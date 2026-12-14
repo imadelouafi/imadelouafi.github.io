@@ -56,9 +56,8 @@ var PROJECTS = [
     count: { en: '25-page guidelines · 6 mockups', fr: 'Charte 25 pages · 6 mockups' },
     link: ['Instagram ↗', 'https://instagram.com/hina.sushi_azrou'],
     groups: [
-      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/hina-rl-sac.jpg', 'Delivery bag'], ['work/hina-rl-boites.jpg', 'Boxes and team T-shirt'], ['work/hina-rl-gobelet.jpg', 'Cup'], ['work/hina-rl-facade.jpg', 'Shopfront awning'], ['work/hina-rl-tote.jpg', 'Tote bag'], ['work/hina-rl-instagram.jpg', 'Instagram posts']] },
       { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/hina/p00.jpg', 'Cover'], ['guides/hina/p02.jpg', 'Brand'], ['guides/hina/p03.jpg', 'Reading the logo'], ['guides/hina/p04.jpg', 'Palette from the maki'], ['guides/hina/p05.jpg', 'Structure'], ['guides/hina/p06.jpg', 'Main logo'], ['guides/hina/p07.jpg', 'Versions'], ['guides/hina/p08.jpg', 'Clear space'], ['guides/hina/p09.jpg', 'Logo on backgrounds'], ['guides/hina/p10.jpg', 'Misuse'], ['guides/hina/p11.jpg', 'Palette'], ['guides/hina/p12.jpg', 'Combinations'], ['guides/hina/p13.jpg', 'Gang of Three'], ['guides/hina/p14.jpg', 'Poppins and Cairo'], ['guides/hina/p15.jpg', 'Icons'], ['guides/hina/p16.jpg', 'Patterns'], ['guides/hina/p17.jpg', 'Photo style'], ['guides/hina/p24.jpg', 'End']] },
-      { t: { en: 'Posters', fr: 'Affiches' }, cols: 2, imgs: [['work/hina-rl-affiche.jpg', 'Roll with the best'], ['work/hina-kol-9et3a.jpg', 'في السوشي في كل قطعة']] }
+      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/hina-rl-sac.jpg', 'Delivery bag'], ['work/hina-rl-boites.jpg', 'Boxes and team T-shirt'], ['work/hina-rl-gobelet.jpg', 'Cup'], ['work/hina-rl-facade.jpg', 'Shopfront awning'], ['work/hina-rl-tote.jpg', 'Tote bag'], ['work/hina-rl-instagram.jpg', 'Instagram posts']] }
     ]
   },
   {
