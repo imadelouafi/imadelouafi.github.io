@@ -219,7 +219,7 @@ var ZN9A_LOGO = { t: 'Zn9a Studio', k: { en: 'Clothing', fr: 'Vêtements' } };
 
 var GUIDES = [
   { f: 'hina-sushi-board-v3.jpg', t: 'Hina Sushi' },
-  { f: 'guidelines-berbere.jpg', t: 'Berbère' },
+  { f: 'guidelines-berbere-2026.jpg', t: 'Berbère' },
   { f: 'guidelines-gaming-school.jpg', t: 'Gaming School' },
   { f: 'guidelines-mini-puzzle.jpg', t: 'Mini Puzzle' },
   { f: 'guidelines-fast-go.jpg', t: 'Fast Go Delivery' }
