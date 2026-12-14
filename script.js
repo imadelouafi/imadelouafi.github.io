@@ -47,17 +47,18 @@ var PROJECTS = [
     ]
   },
   {
-    id: 'hina-sushi', cover: 'covers/hina-sushi.jpg', title: 'Hina Sushi',
+    id: 'hina-sushi', cover: 'covers/hina-sushi-v2.jpg', title: 'Hina Sushi',
     tag: { en: 'Branding · Social media', fr: 'Branding · Réseaux sociaux' },
     short: { en: 'Full brand for a sushi restaurant in Azrou.', fr: 'Identité complète d’un restaurant de sushi à Azrou.' },
-    intro: { en: 'A complete identity for a sushi spot in Azrou, built around a coral sun on a dark background and a playful character. The system covers the logo and its variations, the brand board, social posts and a clean digital menu.',
-             fr: 'Une identité complète pour un restaurant de sushi à Azrou, construite autour d’un soleil corail sur fond sombre et d’un personnage ludique. Le système couvre le logo et ses déclinaisons, la charte, les posts et un menu digital.' },
-    meta: { client: 'Hina Sushi, Azrou', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, posts, menu', fr: 'Logo, charte, posts, menu' } },
+    intro: { en: 'A complete identity for a sushi spot in Azrou. Her hair bun is a maki, her hairpins are chopsticks, and the whole palette comes from the roll: salmon, nori, rice and avocado. The guidelines cover the logo, colours, type, 16 icons, patterns and every printed piece.',
+             fr: 'Une identité complète pour un restaurant de sushi à Azrou. Son chignon est un maki, ses épingles sont des baguettes, et toute la palette vient du rouleau : saumon, nori, riz et avocat. La charte couvre le logo, les couleurs, la typographie, 16 icônes, les motifs et chaque support imprimé.' },
+    meta: { client: 'Hina Sushi, Azrou', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, packaging, menu', fr: 'Logo, charte, icônes, packaging, menu' } },
+    count: { en: '25-page guidelines · 6 mockups', fr: 'Charte 25 pages · 6 mockups' },
     link: ['Instagram ↗', 'https://instagram.com/hina.sushi_azrou'],
     groups: [
-      { t: { en: 'Logo variations', fr: 'Déclinaisons du logo' }, cols: 4, logos: true, fill: true, imgs: [['logos/hina-sushi.png', 'Black'], ['logos/hina-sushi-2.png', 'Black · alt'], ['logos/hina-sushi-3.png', 'Burgundy'], ['logos/hina-sushi-4.png', 'Grey']] },
-      { t: { en: 'Posters', fr: 'Affiches' }, cols: 2, imgs: [['work/hina-chaque-bouchee.jpg', 'À chaque bouchée'], ['work/hina-kol-9et3a.jpg', 'في السوشي في كل قطعة']] },
-      { t: { en: 'Brand board', fr: 'Planche de marque' }, cols: 1, narrow: true, imgs: [['guides/hina-sushi-board.jpg', 'Hina Sushi · Brand board']] }
+      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/hina-mk-emballages.jpg', 'Packaging'], ['work/hina-mk-carte.jpg', 'Business card'], ['work/hina-mk-menu.jpg', 'Menu'], ['work/hina-mk-stickers.jpg', 'Stickers and chopstick sleeves'], ['work/hina-mk-enseigne.jpg', 'Shop sign'], ['work/hina-mk-stories.jpg', 'Instagram stories']] },
+      { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/hina/p00.jpg', 'Cover'], ['guides/hina/p02.jpg', 'Brand'], ['guides/hina/p03.jpg', 'Reading the logo'], ['guides/hina/p04.jpg', 'Palette from the maki'], ['guides/hina/p05.jpg', 'Structure'], ['guides/hina/p06.jpg', 'Main logo'], ['guides/hina/p07.jpg', 'Versions'], ['guides/hina/p08.jpg', 'Clear space'], ['guides/hina/p09.jpg', 'Logo on backgrounds'], ['guides/hina/p10.jpg', 'Misuse'], ['guides/hina/p11.jpg', 'Palette'], ['guides/hina/p12.jpg', 'Combinations'], ['guides/hina/p13.jpg', 'Gang of Three'], ['guides/hina/p14.jpg', 'Poppins and Cairo'], ['guides/hina/p15.jpg', 'Icons'], ['guides/hina/p16.jpg', 'Patterns'], ['guides/hina/p17.jpg', 'Photo style'], ['guides/hina/p24.jpg', 'End']] },
+      { t: { en: 'Posters', fr: 'Affiches' }, cols: 2, imgs: [['work/hina-kol-9et3a.jpg', 'في السوشي في كل قطعة']] }
     ]
   },
   {
@@ -218,7 +219,7 @@ var LOGOS = [
 var ZN9A_LOGO = { t: 'Zn9a Studio', k: { en: 'Clothing', fr: 'Vêtements' } };
 
 var GUIDES = [
-  { f: 'hina-sushi-board.jpg', t: 'Hina Sushi' },
+  { f: 'hina-sushi-board-v2.jpg', t: 'Hina Sushi' },
   { f: 'guidelines-berbere.jpg', t: 'Berbère' },
   { f: 'guidelines-gaming-school.jpg', t: 'Gaming School' },
   { f: 'guidelines-mini-puzzle.jpg', t: 'Mini Puzzle' },
@@ -312,6 +313,7 @@ function projectWork(p) {
   return { imgs: imgs, vids: vids, p: p };
 }
 function countLabel(w) {
+  if (w.p && w.p.count) return tr(w.p.count);
   var fr = lang === 'fr', out = [];
   if (w.imgs.length) out.push(w.imgs.length + ' ' + (fr ? 'affiche' : 'poster') + (w.imgs.length > 1 ? 's' : ''));
   if (w.vids) out.push(w.vids + ' ' + (fr ? 'vidéo' : 'video') + (w.vids > 1 ? 's' : ''));
@@ -397,7 +399,7 @@ function renderIdentity() {
 
 function renderStats() {
   var posters = POSTERS.length;
-  PROJECTS.forEach(function (p) { p.groups.forEach(function (g) { if (g.imgs && !g.logos && !g.narrow) posters += g.imgs.length; }); });
+  PROJECTS.forEach(function (p) { p.groups.forEach(function (g) { if (g.imgs && !g.logos && !g.narrow && !g.noCount) posters += g.imgs.length; }); });
   $('stProjects').textContent = PROJECTS.length;
   $('stPosters').textContent = posters + '+';
   $('stVideos').textContent = Object.keys(VIDEOS).length;
@@ -440,7 +442,7 @@ function openCase(id, keepScroll) {
   p.groups.forEach(function (g) {
     h += '<section class="cs-group"><h3>' + esc(tr(g.t)) + '</h3>' + (g.note ? '<p class="cs-note">' + esc(tr(g.note)) + '</p>' : '<p class="cs-note"></p>');
     if (g.imgs) {
-      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
+      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + (g.pages ? ' pages' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
       g.imgs.forEach(function (im) {
         var k = caseImgs.length; caseImgs.push({ src: A + im[0], t: im[1], tall: !!g.narrow });
         h += '<figure data-ci="' + k + '"' + (g.fill ? ' class="fill"' : '') + '><img src="' + A + im[0] + '" alt="' + esc(im[1]) + '" loading="lazy"></figure>';
