@@ -47,6 +47,19 @@ var PROJECTS = [
     ]
   },
   {
+    id: 'berbere', cover: 'covers/berbere.jpg', title: 'Berbère',
+    tag: { en: 'Branding · Packaging', fr: 'Branding · Packaging' },
+    short: { en: 'Amazigh food brand, from the logo to the table.', fr: 'Marque de cuisine amazighe, du logo à la table.' },
+    intro: { en: 'An identity for Amazigh cuisine. She wears the Yaz on her forehead and holds the tajine in both hands. The palette comes from the table: mint, olive, oil, date and semolina. The guidelines cover the logo, colours, Latin and Arabic type, 12 line icons, 6 line patterns and packaging.',
+             fr: 'Une identité pour la cuisine amazighe. Elle porte le Yaz sur le front et tient le tajine à deux mains. La palette vient de la table : menthe, olive, huile, datte et semoule. La charte couvre le logo, les couleurs, la typographie latine et arabe, 12 icônes au trait, 6 motifs au trait et le packaging.' },
+    meta: { client: 'Berbère', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, patterns, packaging', fr: 'Logo, charte, icônes, motifs, packaging' } },
+    count: { en: '27-page guidelines · 6 mockups', fr: 'Charte 27 pages · 6 mockups' },
+    groups: [
+      { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/berbere/p01.jpg', 'Cover'], ['guides/berbere/p02.jpg', 'Overview'], ['guides/berbere/p03.jpg', 'Brand essence'], ['guides/berbere/p04.jpg', 'Personality'], ['guides/berbere/p06.jpg', 'Reading the logo'], ['guides/berbere/p07.jpg', 'Clear space'], ['guides/berbere/p08.jpg', 'Logo sizes'], ['guides/berbere/p09.jpg', 'Versions'], ['guides/berbere/p10.jpg', 'Logo on backgrounds'], ['guides/berbere/p12.jpg', 'Palette'], ['guides/berbere/p13.jpg', 'Yaz'], ['guides/berbere/p14.jpg', 'Amazigh signs'], ['guides/berbere/p15.jpg', 'Poppins'], ['guides/berbere/p16.jpg', 'Cairo'], ['guides/berbere/p17.jpg', 'Icons'], ['guides/berbere/p18.jpg', 'Main patterns'], ['guides/berbere/p19.jpg', 'Secondary patterns'], ['guides/berbere/p27.jpg', 'End']] },
+      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/berbere-enseigne.jpg', 'Shop sign'], ['work/berbere-menu.jpg', 'Menu'], ['work/berbere-huile.jpg', 'Olive oil label'], ['work/berbere-tablier.jpg', 'Apron'], ['work/berbere-the.jpg', 'Mint tea pouch'], ['work/berbere-banniere.jpg', 'Banner']] }
+    ]
+  },
+  {
     id: 'hina-sushi', cover: 'covers/hina-sushi-v3.jpg', title: 'Hina Sushi',
     tag: { en: 'Branding · Social media', fr: 'Branding · Réseaux sociaux' },
     short: { en: 'Full brand for a sushi restaurant in Azrou.', fr: 'Identité complète d’un restaurant de sushi à Azrou.' },
