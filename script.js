@@ -60,7 +60,7 @@ var PROJECTS = [
     ]
   },
   {
-    id: 'hina-sushi', cover: 'covers/hina-sushi-v3.jpg', title: 'Hina Sushi',
+    id: 'hina-sushi', cover: 'covers/hina-sushi-v4.jpg', title: 'Hina Sushi',
     tag: { en: 'Branding · Social media', fr: 'Branding · Réseaux sociaux' },
     short: { en: 'Full brand for a sushi restaurant in Azrou.', fr: 'Identité complète d’un restaurant de sushi à Azrou.' },
     intro: { en: 'A complete identity for a sushi spot in Azrou. Her hair bun is a maki, her hairpins are chopsticks, and the whole palette comes from the roll: salmon, nori, rice and avocado. The guidelines cover the logo, colours, type, 16 icons, patterns, packaging, shopfront and social posts.',
