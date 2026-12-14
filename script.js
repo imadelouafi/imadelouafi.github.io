@@ -47,18 +47,18 @@ var PROJECTS = [
     ]
   },
   {
-    id: 'hina-sushi', cover: 'covers/hina-sushi-v2.jpg', title: 'Hina Sushi',
+    id: 'hina-sushi', cover: 'covers/hina-sushi-v3.jpg', title: 'Hina Sushi',
     tag: { en: 'Branding · Social media', fr: 'Branding · Réseaux sociaux' },
     short: { en: 'Full brand for a sushi restaurant in Azrou.', fr: 'Identité complète d’un restaurant de sushi à Azrou.' },
-    intro: { en: 'A complete identity for a sushi spot in Azrou. Her hair bun is a maki, her hairpins are chopsticks, and the whole palette comes from the roll: salmon, nori, rice and avocado. The guidelines cover the logo, colours, type, 16 icons, patterns and every printed piece.',
-             fr: 'Une identité complète pour un restaurant de sushi à Azrou. Son chignon est un maki, ses épingles sont des baguettes, et toute la palette vient du rouleau : saumon, nori, riz et avocat. La charte couvre le logo, les couleurs, la typographie, 16 icônes, les motifs et chaque support imprimé.' },
-    meta: { client: 'Hina Sushi, Azrou', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, packaging, menu', fr: 'Logo, charte, icônes, packaging, menu' } },
+    intro: { en: 'A complete identity for a sushi spot in Azrou. Her hair bun is a maki, her hairpins are chopsticks, and the whole palette comes from the roll: salmon, nori, rice and avocado. The guidelines cover the logo, colours, type, 16 icons, patterns, packaging, shopfront and social posts.',
+             fr: 'Une identité complète pour un restaurant de sushi à Azrou. Son chignon est un maki, ses épingles sont des baguettes, et toute la palette vient du rouleau : saumon, nori, riz et avocat. La charte couvre le logo, les couleurs, la typographie, 16 icônes, les motifs, le packaging, la façade et les réseaux sociaux.' },
+    meta: { client: 'Hina Sushi, Azrou', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, packaging, social posts', fr: 'Logo, charte, icônes, packaging, posts' } },
     count: { en: '25-page guidelines · 6 mockups', fr: 'Charte 25 pages · 6 mockups' },
     link: ['Instagram ↗', 'https://instagram.com/hina.sushi_azrou'],
     groups: [
-      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/hina-mk-emballages.jpg', 'Packaging'], ['work/hina-mk-carte.jpg', 'Business card'], ['work/hina-mk-menu.jpg', 'Menu'], ['work/hina-mk-stickers.jpg', 'Stickers and chopstick sleeves'], ['work/hina-mk-enseigne.jpg', 'Shop sign'], ['work/hina-mk-stories.jpg', 'Instagram stories']] },
+      { t: { en: 'Applications', fr: 'Applications' }, cols: 2, noCount: true, imgs: [['work/hina-rl-sac.jpg', 'Delivery bag'], ['work/hina-rl-boites.jpg', 'Boxes and team T-shirt'], ['work/hina-rl-gobelet.jpg', 'Cup'], ['work/hina-rl-facade.jpg', 'Shopfront awning'], ['work/hina-rl-tote.jpg', 'Tote bag'], ['work/hina-rl-instagram.jpg', 'Instagram posts']] },
       { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/hina/p00.jpg', 'Cover'], ['guides/hina/p02.jpg', 'Brand'], ['guides/hina/p03.jpg', 'Reading the logo'], ['guides/hina/p04.jpg', 'Palette from the maki'], ['guides/hina/p05.jpg', 'Structure'], ['guides/hina/p06.jpg', 'Main logo'], ['guides/hina/p07.jpg', 'Versions'], ['guides/hina/p08.jpg', 'Clear space'], ['guides/hina/p09.jpg', 'Logo on backgrounds'], ['guides/hina/p10.jpg', 'Misuse'], ['guides/hina/p11.jpg', 'Palette'], ['guides/hina/p12.jpg', 'Combinations'], ['guides/hina/p13.jpg', 'Gang of Three'], ['guides/hina/p14.jpg', 'Poppins and Cairo'], ['guides/hina/p15.jpg', 'Icons'], ['guides/hina/p16.jpg', 'Patterns'], ['guides/hina/p17.jpg', 'Photo style'], ['guides/hina/p24.jpg', 'End']] },
-      { t: { en: 'Posters', fr: 'Affiches' }, cols: 2, imgs: [['work/hina-kol-9et3a.jpg', 'في السوشي في كل قطعة']] }
+      { t: { en: 'Posters', fr: 'Affiches' }, cols: 2, imgs: [['work/hina-rl-affiche.jpg', 'Roll with the best'], ['work/hina-kol-9et3a.jpg', 'في السوشي في كل قطعة']] }
     ]
   },
   {
@@ -219,7 +219,7 @@ var LOGOS = [
 var ZN9A_LOGO = { t: 'Zn9a Studio', k: { en: 'Clothing', fr: 'Vêtements' } };
 
 var GUIDES = [
-  { f: 'hina-sushi-board-v2.jpg', t: 'Hina Sushi' },
+  { f: 'hina-sushi-board-v3.jpg', t: 'Hina Sushi' },
   { f: 'guidelines-berbere.jpg', t: 'Berbère' },
   { f: 'guidelines-gaming-school.jpg', t: 'Gaming School' },
   { f: 'guidelines-mini-puzzle.jpg', t: 'Mini Puzzle' },
