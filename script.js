@@ -47,7 +47,7 @@ var PROJECTS = [
     ]
   },
   {
-    id: 'berbere', cover: 'covers/berbere.jpg', title: 'Berbère',
+    id: 'berbere', cover: 'covers/berbere-v2.jpg', title: 'Berbère',
     tag: { en: 'Branding · Packaging', fr: 'Branding · Packaging' },
     short: { en: 'Amazigh food brand, from the logo to the table.', fr: 'Marque de cuisine amazighe, du logo à la table.' },
     intro: { en: 'An identity for Amazigh cuisine. She wears the Yaz on her forehead and holds the tajine in both hands. The palette comes from the table: mint, olive, oil, date and semolina. The guidelines cover the logo, colours, Latin and Arabic type, 12 line icons, 6 line patterns and packaging.',
