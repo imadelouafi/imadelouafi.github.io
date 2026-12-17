@@ -10,6 +10,11 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    groups: sections inside the project page.
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
+/* projects shown on the main page (the others stay reachable: logos, next-project links) */
+var HOME = ['al-akhawayn', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+/* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal' };
+
 var PROJECTS = [
   {
     id: 'al-akhawayn', cover: 'covers/open-doors.jpg', title: 'Al Akhawayn University',
@@ -166,27 +171,27 @@ var POSTERS = [
 
 /* ---------- Videos ----------  r = ratio, s = size on the main page */
 var VIDEOS = {
-  'botola-pro': { t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
-  'reel-stormy': { t: 'Stormy · “It’s true”', d: 'Kelma Podcast · reel 9:16', r: '9/16', s: 's' },
-  'reel-business-talk': { t: 'Business+ Talk #60', d: 'Podcast reel · 9:16', r: '9/16', s: 't' },
-  'reel-inkonnu': { t: 'Inkonnu · “Ana howa ana”', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
-  'reel-dizzy-doc': { t: 'Dizzy Dros · Documentary cut', d: 'Kelma Podcast · 3 angles · 9:16', r: '9/16', s: 't' },
-  'reel-pauseflow': { t: 'Pause Flow · Philosophy', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
-  'inwi-5g': { t: 'inwi · 5G motion ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 't' },
-  'aicha-collage-ad': { t: 'Aicha · Collage ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 's' },
-  'aui-open-doors-landscape': { t: 'Open Doors · Main film', d: 'Al Akhawayn · 16:9', r: '16/9', s: 'f' },
-  'aui-open-doors-story': { t: 'Open Doors · Story', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
-  'aui-morocco-canada': { t: 'Morocco vs Canada', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
-  'montagnes-02': { t: 'Pizza in the making', d: 'Les Montagnes · 9:16', r: '9/16', s: 't' },
-  'aui-open-doors-portrait': { t: 'Open Doors · Post', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
-  'aui-throne-day': { t: 'Throne Day', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
-  'aui-throne-day-2': { t: 'Throne Day · Gold', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
+  'botola-pro': { k: 'concept', t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
+  'reel-stormy': { k: 'personal', t: 'Stormy · “It’s true”', d: 'Kelma Podcast · reel 9:16', r: '9/16', s: 's' },
+  'reel-business-talk': { k: 'personal', t: 'Business+ Talk #60', d: 'Podcast reel · 9:16', r: '9/16', s: 't' },
+  'reel-inkonnu': { k: 'personal', t: 'Inkonnu · “Ana howa ana”', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
+  'reel-dizzy-doc': { k: 'personal', t: 'Dizzy Dros · Documentary cut', d: 'Kelma Podcast · 3 angles · 9:16', r: '9/16', s: 't' },
+  'reel-pauseflow': { k: 'personal', t: 'Pause Flow · Philosophy', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
+  'inwi-5g': { k: 'concept', t: 'inwi · 5G motion ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 't' },
+  'aicha-collage-ad': { k: 'concept', t: 'Aicha · Collage ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 's' },
+  'aui-open-doors-landscape': { k: 'client', t: 'Open Doors · Main film', d: 'Al Akhawayn · 16:9', r: '16/9', s: 'f' },
+  'aui-open-doors-story': { k: 'client', t: 'Open Doors · Story', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
+  'aui-morocco-canada': { k: 'client', t: 'Morocco vs Canada', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
+  'montagnes-02': { k: 'client', t: 'Pizza in the making', d: 'Les Montagnes · 9:16', r: '9/16', s: 't' },
+  'aui-open-doors-portrait': { k: 'client', t: 'Open Doors · Post', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
+  'aui-throne-day': { k: 'client', t: 'Throne Day', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
+  'aui-throne-day-2': { k: 'client', t: 'Throne Day · Gold', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
   'afl-germany-history': { t: 'Germany’s road to defeat', d: 'Editorial · motion poster', r: '1/1', s: 's' },
-  'montagnes-01': { t: 'Cocktails & kitchen', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
-  'montagnes-03': { t: 'Cocktails', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
-  'afc-film-1': { t: 'AFC · Film 01', d: 'AI fashion film · 1:1', r: '1/1', s: 't' },
-  'afc-film-2': { t: 'AFC · Film 02', d: 'AI fashion film · 1:1', r: '1/1', s: 't' },
-  'afc-film-3': { t: 'AFC · Film 03', d: 'AI fashion film · 1:1', r: '1/1', s: 't' }
+  'montagnes-01': { k: 'client', t: 'Cocktails & kitchen', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
+  'montagnes-03': { k: 'client', t: 'Cocktails', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
+  'afc-film-1': { k: 'client', t: 'AFC · Film 01', d: 'AI fashion film · 1:1', r: '1/1', s: 't' },
+  'afc-film-2': { k: 'client', t: 'AFC · Film 02', d: 'AI fashion film · 1:1', r: '1/1', s: 't' },
+  'afc-film-3': { k: 'client', t: 'AFC · Film 03', d: 'AI fashion film · 1:1', r: '1/1', s: 't' }
 };
 /* BEFORE / AFTER — template: add an entry, put <id>-before.mp4 / <id>-after.mp4 (+ .jpg posters) in assets/video.
    cuts = the pieces of the raw clip kept in the edit, in frames [start, end) at fps — lets the raw follow the edit. */
@@ -226,15 +231,25 @@ var BEFORE_AFTER = [
     ]
   }
 ];
+/* Motion section: one film on top, then groups shown as scrollable rows */
+var MOTION_TOP = 'botola-pro';
+var MOTION_GROUPS = [
+  { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
+    items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'reel-inkonnu', 'reel-pauseflow'] },
+  { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
+    items: ['inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
+  { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
+    items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03', 'afc-film-1', 'afc-film-2', 'afc-film-3'] }
+];
 var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'reel-inkonnu', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
-  { f: 'hina-sushi.png', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
-  { f: 'neostreet.png', t: 'NeoStreet', k: { en: 'Streetwear', fr: 'Streetwear' }, c: '#FFFFFF' },
-  { f: 'afc.png', t: 'Gaming School', k: { en: 'Education', fr: 'Éducation' }, c: '#FFFFFF' },
-  { f: 'fast-go.png', t: 'Fast Go Delivery', k: { en: 'Delivery', fr: 'Livraison' }, c: '#FCEEDB' },
-  { f: 'berbere.png', t: 'Berbère', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#FFFFFF' },
-  { f: 'mini-puzzle.png', t: 'Mini Puzzle', k: { en: 'Kids brand', fr: 'Marque enfants' }, c: '#E6E7E8' }
+  { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
+  { f: 'neostreet.png', url: 'https://instagram.com/neostreet__', t: 'NeoStreet', k: { en: 'Streetwear', fr: 'Streetwear' }, c: '#FFFFFF' },
+  { f: 'afc.png', go: 'gaming-school', t: 'Gaming School', k: { en: 'Education', fr: 'Éducation' }, c: '#FFFFFF' },
+  { f: 'fast-go.png', go: 'fast-go', t: 'Fast Go Delivery', k: { en: 'Delivery', fr: 'Livraison' }, c: '#FCEEDB' },
+  { f: 'berbere.png', go: 'berbere', t: 'Berbère', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#FFFFFF' },
+  { f: 'mini-puzzle.png', guide: 'guidelines-mini-puzzle.jpg', t: 'Mini Puzzle', k: { en: 'Kids brand', fr: 'Marque enfants' }, c: '#E6E7E8' }
 ];
 var ZN9A_LOGO = { t: 'Zn9a Studio', k: { en: 'Clothing', fr: 'Vêtements' } };
 
@@ -276,12 +291,12 @@ var I18N = {
     'ct.open': 'Ouvert aux nouveaux projets &amp; postes', 'ct.title': 'Une marque<br>à <em>construire ?</em>',
     'ct.phone': 'Téléphone', 'ct.copy': 'Copier', 'ct.mail': 'M’envoyer un email',
     'foot.role': 'Graphiste &amp; Monteur vidéo · Azrou, Maroc', 'foot.top': 'Haut de page ↑',
-    'cs.back': 'Tous les projets'
+    'cs.back': 'Tous les projets', 'id.title2': 'Logos &amp; marques', 'm.ba': 'Avant / après', 'm.bas': 'Du clip brut au montage final, coupe par coupe.'
   }
 };
 var UI = {
-  en: { view: 'View project', all: 'All', editorial: 'Editorial series', concept: 'Concept ads', client: 'Client', role: 'Role', year: 'Year', deliv: 'Deliverables', next: 'Next project', video: 'Video', copied: 'Copied ✓', fail: 'Copy failed', of: 'of', feat: 'Featured experience · Internship', case: 'View the case study', ba: 'Before / After', before: 'Before', after: 'After', raw: 'raw footage', edit: 'final edit', play: 'Play both', pause: 'Pause', sound: 'Sound', did: 'What I did' },
-  fr: { view: 'Voir le projet', all: 'Tout', editorial: 'Séries éditoriales', concept: 'Pubs concept', client: 'Client', role: 'Rôle', year: 'Année', deliv: 'Livrables', next: 'Projet suivant', video: 'Vidéo', copied: 'Copié ✓', fail: 'Échec', of: 'sur', feat: 'Expérience phare · Stage', case: 'Voir l’étude de cas', ba: 'Avant / Après', before: 'Avant', after: 'Après', raw: 'vidéo brute', edit: 'montage final', play: 'Lire les deux', pause: 'Pause', sound: 'Son', did: 'Ce que j’ai fait' }
+  en: { view: 'View project', all: 'All', editorial: 'Editorial series', concept: 'Concept ads', client: 'Client', role: 'Role', year: 'Year', deliv: 'Deliverables', next: 'Next project', video: 'Video', copied: 'Copied ✓', fail: 'Copy failed', of: 'of', feat: 'Featured experience · Internship', case: 'View the case study', ba: 'Before / After', before: 'Before', after: 'After', raw: 'raw footage', edit: 'final edit', play: 'Play both', pause: 'Pause', sound: 'Sound', did: 'What I did', kclient: 'Client', kconcept: 'Concept', kpersonal: 'Personal', showAll: 'Show all posters', showLess: 'Show less', swipe: 'Scroll' },
+  fr: { view: 'Voir le projet', all: 'Tout', editorial: 'Séries éditoriales', concept: 'Pubs concept', client: 'Client', role: 'Rôle', year: 'Année', deliv: 'Livrables', next: 'Projet suivant', video: 'Vidéo', copied: 'Copié ✓', fail: 'Échec', of: 'sur', feat: 'Expérience phare · Stage', case: 'Voir l’étude de cas', ba: 'Avant / Après', before: 'Avant', after: 'Après', raw: 'vidéo brute', edit: 'montage final', play: 'Lire les deux', pause: 'Pause', sound: 'Son', did: 'Ce que j’ai fait', kclient: 'Client', kconcept: 'Concept', kpersonal: 'Perso', showAll: 'Voir toutes les affiches', showLess: 'Voir moins', swipe: 'Défiler' }
 };
 
 /* =========================================================
@@ -291,6 +306,8 @@ var root = document.documentElement;
 var lang = root.lang === 'fr' ? 'fr' : 'en';
 function tr(v) { return v == null ? '' : (typeof v === 'string' ? v : (v[lang] || v.en)); }
 function u(k) { return UI[lang][k]; }
+function pad(n) { return (n < 10 ? '0' : '') + n; }
+function kindHTML(k) { return k ? '<em class="kind ' + k + '">' + u('k' + k) + '</em>' : ''; }
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 function $(id) { return document.getElementById(id); }
 
@@ -305,6 +322,7 @@ function renderClients() {
 function pages() { return PROJECTS.filter(function (p) { return !p.external; }); }
 
 function renderFeatured() {
+  if (!$('featured')) return;
   var p = PROJECTS.filter(function (x) { return x.featured; })[0]; if (!p) return;
   $('featured').innerHTML =
     '<div class="ft-text">' +
@@ -348,6 +366,7 @@ function countLabel(w) {
 var SHOW = 5;
 function renderProjects() {
   $('projects').innerHTML = PROJECTS.map(function (p, i) {
+    if (HOME.indexOf(p.id) < 0) return '';
     var href = p.external ? p.external + '" target="_blank" rel="noopener' : '#project/' + p.id;
     var w = projectWork(p), cnt = countLabel(w);
     var strip = '';
@@ -364,7 +383,7 @@ function renderProjects() {
       '<div class="p-img"><img src="' + A + p.cover + '" alt="' + esc(p.title) + '" loading="lazy" width="1410" height="1057">' +
       (cnt ? '<span class="p-count">' + cnt + '</span>' : '') +
       '<span class="p-open">' + (p.external ? 'Instagram ↗' : u('view') + ' →') + '</span></div>' +
-      '<div class="p-meta"><span class="p-num">' + (i < 9 ? '0' : '') + (i + 1) + '</span><span class="p-tag">' + esc(tr(p.tag)) + '</span>' +
+      '<div class="p-meta"><span class="p-num">' + pad(HOME.indexOf(p.id) + 1) + '</span><span class="p-tag">' + esc(tr(p.tag)) + kindHTML(KIND[p.id]) + '</span>' +
       '<h3>' + esc(p.title) + '</h3><p>' + esc(tr(p.short)) + '</p></div></a>' + strip + '</article>';
   }).join('');
 }
@@ -386,9 +405,21 @@ function renderPosters() {
     return '<figure class="tile' + (p.wide ? ' wide' : '') + (hide ? ' hide' : '') + '" data-i="' + i + '" data-cat="' + p.c + '" tabindex="0" role="button" aria-label="' + esc(p.t) + '">' +
       '<img src="' + A + 'work/' + p.f + '" alt="' + esc(p.t) + '" loading="lazy" decoding="async"><figcaption>' + esc(p.t) + '</figcaption></figure>';
   }).join('');
+  wallState();
 }
+var wallOpen = false;
+function wallState() {
+  var many = curFilter === 'all' && POSTERS.length > 7;
+  $('wall').classList.toggle('clamped', many && !wallOpen);
+  $('wallMore').hidden = !many;
+  $('wallMore').textContent = wallOpen ? u('showLess') : u('showAll') + ' (' + POSTERS.length + ')';
+}
+$('wallMore').addEventListener('click', function () {
+  wallOpen = !wallOpen; wallState();
+  if (!wallOpen) $('posters').scrollIntoView({ behavior: 'smooth' });
+});
 function setFilter(id) {
-  curFilter = id;
+  curFilter = id; wallState();
   $('filters').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === id ? 'true' : 'false'); });
   $('wall').querySelectorAll('.tile').forEach(function (t) {
     var show = id === 'all' || t.dataset.cat === id;
@@ -401,21 +432,39 @@ function clipHTML(key, size) {
   var v = VIDEOS[key];
   return '<figure class="clip ' + size + '" data-rv><div class="screen" style="aspect-ratio:' + v.r + '" tabindex="0" role="button" aria-label="Play ' + esc(v.t) + '" data-src="' + A + 'video/' + key + '.mp4">' +
     '<img src="' + A + 'video/' + key + '.jpg" alt="" loading="lazy"><span class="lbl">' + u('video') + '</span><span class="play"></span></div>' +
-    '<figcaption><b>' + esc(v.t) + '</b><span>' + esc(v.d) + '</span></figcaption></figure>';
+    '<figcaption><b>' + esc(v.t) + '</b><span>' + kindHTML(v.k) + esc(v.d) + '</span></figcaption></figure>';
 }
-function renderReel() { $('reel').innerHTML = MAIN_REEL.map(function (k) { return clipHTML(k, VIDEOS[k].s); }).join(''); }
-
-function renderIdentity() {
-  var tiles = LOGOS.map(function (l) {
-    return '<figure class="logo-tile" data-rv><div class="mark" style="--c:' + l.c + '"><img src="' + A + 'logos/' + l.f + '" alt="' + esc(l.t) + ' logo" loading="lazy"></div><figcaption><b>' + esc(l.t) + '</b><span>' + esc(tr(l.k)) + '</span></figcaption></figure>';
-  });
-  tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/zn9a" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:800 clamp(28px,4vw,46px)/1 var(--display);letter-spacing:.02em">ZN9A<sup style="font-size:.4em">®</sup></span></a><figcaption><b>' + ZN9A_LOGO.t + '</b><span>' + esc(tr(ZN9A_LOGO.k)) + '</span></figcaption></figure>');
-  tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/afc" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:400 clamp(34px,5vw,60px)/1 Georgia,serif;letter-spacing:.04em">AFC</span></a><figcaption><b>AFC</b><span>' + (lang === 'fr' ? 'Mode' : 'Fashion') + '</span></figcaption></figure>');
-  $('logoGrid').innerHTML = tiles.join('');
-  $('guides').innerHTML = GUIDES.map(function (g, i) {
-    return '<figure class="guide" data-i="' + i + '" data-rv tabindex="0" role="button" aria-label="' + esc(g.t) + '"><div class="g-img"><img src="' + A + 'guides/' + g.f + '" alt="' + esc(g.t) + ' guidelines" loading="lazy"></div><figcaption>' + esc(g.t) + '</figcaption></figure>';
+function ratio(r) { var a = r.split('/'); return (+a[0] / +a[1]).toFixed(4); }
+function renderReel() {
+  $('reel').innerHTML = clipHTML(MOTION_TOP, 'f');
+  $('mgroups').innerHTML = MOTION_GROUPS.map(function (g, gi) {
+    return '<div class="m-group" data-rv><div class="m-head"><h3>' + esc(tr(g.t)) + '</h3><p>' + esc(tr(g.s)) + '</p>' +
+      '<div class="m-nav"><button type="button" class="m-arrow" data-g="' + gi + '" data-d="-1" aria-label="Previous">←</button><button type="button" class="m-arrow" data-g="' + gi + '" data-d="1" aria-label="Next">→</button></div></div>' +
+      '<div class="m-row" id="mrow' + gi + '">' + g.items.map(function (k) {
+        return clipHTML(k, 'row').replace('class="clip row"', 'class="clip row" style="--ar:' + ratio(VIDEOS[k].r) + '"');
+      }).join('') + '</div></div>';
   }).join('');
 }
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('.m-arrow'); if (!b) return;
+  var row = $('mrow' + b.dataset.g); row.scrollBy({ left: +b.dataset.d * row.clientWidth * 0.8, behavior: 'smooth' });
+});
+
+function renderIdentity() {
+  var tiles = LOGOS.map(function (l, i) {
+    var href = l.go ? '#project/' + l.go : (l.url || '');
+    var open = href ? '<a class="mark" href="' + href + '"' + (l.url ? ' target="_blank" rel="noopener"' : '') + ' style="--c:' + l.c + '">' : '<button type="button" class="mark" data-guide="' + i + '" style="--c:' + l.c + '">';
+    var close = href ? '</a>' : '</button>';
+    return '<figure class="logo-tile" data-rv>' + open + '<img src="' + A + 'logos/' + l.f + '" alt="' + esc(l.t) + ' logo" loading="lazy">' + close + '<figcaption><b>' + esc(l.t) + '</b><span>' + esc(tr(l.k)) + '</span></figcaption></figure>';
+  });
+  tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/zn9a" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:800 clamp(18px,2vw,28px)/1 var(--display);letter-spacing:.02em">ZN9A<sup style="font-size:.4em">®</sup></span></a><figcaption><b>' + ZN9A_LOGO.t + '</b><span>' + esc(tr(ZN9A_LOGO.k)) + '</span></figcaption></figure>');
+  tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/afc" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:400 clamp(22px,2.6vw,34px)/1 Georgia,serif;letter-spacing:.04em">AFC</span></a><figcaption><b>AFC</b><span>' + (lang === 'fr' ? 'Mode' : 'Fashion') + '</span></figcaption></figure>');
+  $('logoGrid').innerHTML = tiles.join('');
+}
+$('logoGrid').addEventListener('click', function (e) {
+  var g = e.target.closest('[data-guide]'); if (!g) return;
+  var l = LOGOS[+g.dataset.guide]; openLB([{ src: A + 'guides/' + l.guide, t: l.t + ' · Guidelines', tall: true }], 0);
+});
 
 function renderStats() {
   var posters = POSTERS.length;
@@ -540,7 +589,16 @@ function renderBA() {
     '</article>';
   }).join('');
   [].forEach.call($('ba').querySelectorAll('.ba'), setupBA);
+  $('baTabs').innerHTML = BEFORE_AFTER.map(function (b, i) { return '<button type="button" role="tab" data-t="' + i + '" aria-selected="' + (i === baCur) + '">' + esc(b.title) + '</button>'; }).join('');
+  baShow(baCur);
 }
+var baCur = 0;
+function baShow(i) {
+  baCur = i;
+  $('ba').querySelectorAll('.ba').forEach(function (el, k) { el.hidden = k !== i; if (k !== i) el.querySelectorAll('video').forEach(function (v) { v.pause(); }); });
+  $('baTabs').querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-selected', k === i); });
+}
+$('baTabs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) baShow(+b.dataset.t); });
 function fmt(t) { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + (t % 60 < 10 ? '0' : '') + (t % 60); }
 function setupBA(el) {
   var b = BEFORE_AFTER[+el.dataset.ba], va = el.querySelector('.ba-a'), vb = el.querySelector('.ba-b');
@@ -620,10 +678,6 @@ $('wall').addEventListener('click', function (e) {
   openLB(vis.map(function (x) { var p = POSTERS[x.dataset.i]; return { src: A + 'work/' + p.f, t: p.t }; }), vis.indexOf(t));
 });
 $('filters').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setFilter(b.dataset.f); });
-$('guides').addEventListener('click', function (e) {
-  var g = e.target.closest('.guide'); if (!g) return;
-  openLB(GUIDES.map(function (x) { return { src: A + 'guides/' + x.f, t: x.t, tall: true }; }), +g.dataset.i);
-});
 lb.querySelector('.lb-x').addEventListener('click', closeLB);
 lb.querySelector('.lb-p').addEventListener('click', function () { show(cur - 1); });
 lb.querySelector('.lb-n').addEventListener('click', function () { show(cur + 1); });

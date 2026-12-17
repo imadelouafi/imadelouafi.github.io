@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css?v=20261214h">
+<link rel="stylesheet" href="style.css?v=20261217b">
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -41,9 +41,8 @@
     <a class="logo" href="#home">Imad El Ouafi<span>.</span></a>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#work" data-i18n="nav.work">Work</a>
-      <a href="#posters" data-i18n="nav.posters">Posters</a>
       <a href="#motion" data-i18n="nav.motion">Motion</a>
-      <a href="#identity" data-i18n="nav.identity">Identity</a>
+      <a href="#posters" data-i18n="nav.posters">Posters</a>
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -63,7 +62,7 @@
       <h1 class="hero-name"><span class="ln">Imad</span><br><em class="ln">El Ouafi</em></h1>
       <p class="role" data-i18n="hero.role">Graphic Designer &amp; Video Editor</p>
       <p class="lead" data-i18n="hero.lead">A creative designer specializing in visual identity, branding, digital content and motion design — turning ideas into visuals people stop to look at.</p>
-      <a class="intern-badge" href="#experience"><img src="assets/logos/al-akhawayn.png" alt="Al Akhawayn University" width="268" height="178"><span data-i18n="hero.intern">Design intern @ <b>Al Akhawayn University</b></span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="intern-badge" href="#project/al-akhawayn"><img src="assets/logos/al-akhawayn.png" alt="Al Akhawayn University" width="268" height="178"><span data-i18n="hero.intern">Design intern @ <b>Al Akhawayn University</b></span><span class="arr" aria-hidden="true">→</span></a>
       <div class="cta">
         <a class="btn primary" href="#work" data-i18n="hero.cta1">See my work</a>
         <a class="btn" href="#contact" data-i18n="hero.cta2">Let's talk</a>
@@ -102,11 +101,6 @@
     <div><b id="stLogos">8</b><span data-i18n="st.logos">Brand identities</span></div>
   </section>
 
-  <!-- ============ FEATURED EXPERIENCE (Al Akhawayn) ============ -->
-  <section id="experience" class="featured-wrap" aria-label="Featured experience">
-    <div class="wrap"><div class="featured" id="featured" data-rv></div></div>
-  </section>
-
   <!-- ============ 01 WORK ============ -->
   <section id="work" class="section">
     <div class="wrap">
@@ -115,59 +109,38 @@
         <div><h2 data-i18n="work.title">Selected work</h2><p class="sec-sub" data-i18n="work.sub">Each project opens into its own page with all the details.</p></div>
       </header>
       <div class="projects" id="projects"></div>
+      <h3 class="sub small" data-i18n="id.title2">Logos &amp; brand marks</h3>
+      <div class="logos compact" id="logoGrid"></div>
     </div>
   </section>
 
-  <!-- ============ 02 POSTERS ============ -->
-  <section id="posters" class="section alt">
-    <div class="wrap">
-      <header class="sec-head">
-        <span class="num">02</span>
-        <div><h2 data-i18n="posters.title">More posters</h2><p class="sec-sub" data-i18n="posters.sub">Editorial series and concept ads. Click any poster to view it large.</p></div>
-      </header>
-      <div class="filters" id="filters" role="group" aria-label="Filter"></div>
-      <div class="poster-grid" id="wall"></div>
-    </div>
-  </section>
-
-  <!-- ============ 03 MOTION ============ -->
+  <!-- ============ 02 MOTION ============ -->
   <section id="motion" class="section dark">
     <div class="wrap">
       <header class="sec-head">
-        <span class="num">03</span>
+        <span class="num">02</span>
         <div><h2 data-i18n="motion.title">Motion &amp; video</h2><p class="sec-sub" data-i18n="motion.sub">After Effects &amp; Premiere Pro. Click a video to play it.</p></div>
       </header>
-      <div class="ba-list" id="ba"></div>
       <div class="reel" id="reel"></div>
+      <div id="mgroups"></div>
+      <div class="m-group">
+        <div class="m-head"><h3 data-i18n="m.ba">Before / after</h3><p data-i18n="m.bas">From the raw clip to the final edit, cut by cut.</p></div>
+        <div class="ba-tabs" id="baTabs" role="tablist"></div>
+        <div class="ba-list" id="ba"></div>
+      </div>
     </div>
   </section>
 
-  <!-- ============ 04 IDENTITY ============ -->
-  <section id="identity" class="section">
+  <!-- ============ 03 POSTERS ============ -->
+  <section id="posters" class="section alt">
     <div class="wrap">
       <header class="sec-head">
-        <span class="num">04</span>
-        <div><h2 data-i18n="id.title">Logos &amp; identity</h2><p class="sec-sub" data-i18n="id.sub">Marks I designed, and the brand guidelines behind them.</p></div>
+        <span class="num">03</span>
+        <div><h2 data-i18n="posters.title">More posters</h2><p class="sec-sub" data-i18n="posters.sub">Editorial series and concept ads. Click any poster to view it large.</p></div>
       </header>
-      <div class="logos" id="logoGrid"></div>
-      <h3 class="sub" data-i18n="id.guides">Brand guidelines</h3>
-      <div class="guides" id="guides"></div>
-    </div>
-  </section>
-
-  <!-- ============ 05 PROCESS ============ -->
-  <section id="process" class="section alt">
-    <div class="wrap">
-      <header class="sec-head">
-        <span class="num">05</span>
-        <div><h2 data-i18n="pr.title">How I work</h2><p class="sec-sub" data-i18n="pr.sub">A clear process, from your brief to the final files.</p></div>
-      </header>
-      <ol class="process">
-        <li><b>01</b><h3 data-i18n="pr.1t">Brief</h3><p data-i18n="pr.1">We talk about your brand, your audience and your goal.</p></li>
-        <li><b>02</b><h3 data-i18n="pr.2t">Concept</h3><p data-i18n="pr.2">Research, moodboard and a clear creative direction.</p></li>
-        <li><b>03</b><h3 data-i18n="pr.3t">Design</h3><p data-i18n="pr.3">Visuals, animation and revisions until it feels right.</p></li>
-        <li><b>04</b><h3 data-i18n="pr.4t">Delivery</h3><p data-i18n="pr.4">Final files ready for print, social media and the web.</p></li>
-      </ol>
+      <div class="filters" id="filters" role="group" aria-label="Filter"></div>
+      <div class="poster-grid clamped" id="wall"></div>
+      <div class="more-row"><button type="button" class="btn" id="wallMore"></button></div>
     </div>
   </section>
 
@@ -175,7 +148,7 @@
   <section id="about" class="section">
     <div class="wrap">
       <header class="sec-head">
-        <span class="num">06</span>
+        <span class="num">04</span>
         <div><h2 data-i18n="ab.title">About &amp; services</h2></div>
       </header>
       <div class="about">
@@ -246,6 +219,6 @@
   <figure><img alt=""><figcaption></figcaption></figure>
 </div>
 
-<script src="script.js?v=20261214h"></script>
+<script src="script.js?v=20261217b"></script>
 </body>
 </html>
