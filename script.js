@@ -4,7 +4,7 @@
    ========================================================= */
 var A = 'assets/';
 
-var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', 'NeoStreet', 'Zn9a Studio', 'Gaming School', 'Fast Go Delivery', 'Berbère', 'Mini Puzzle'];
+var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', 'NeoStreet', 'Zn9a Studio', 'Fast Go Delivery'];
 
 /* ---------- Projects (each one gets its own page) ----------
    groups: sections inside the project page.
@@ -13,7 +13,7 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
 var HOME = ['al-akhawayn', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
-var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal' };
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept' };
 
 var PROJECTS = [
   {
@@ -57,7 +57,7 @@ var PROJECTS = [
     short: { en: 'Amazigh food brand, from the logo to the table.', fr: 'Marque de cuisine amazighe, du logo à la table.' },
     intro: { en: 'An identity for Amazigh cuisine. She wears the Yaz on her forehead and holds the tajine in both hands. The palette comes from the table: mint, olive, oil, date and semolina. The guidelines cover the logo, colours, Latin and Arabic type, 12 line icons, 6 line patterns and packaging.',
              fr: 'Une identité pour la cuisine amazighe. Elle porte le Yaz sur le front et tient le tajine à deux mains. La palette vient de la table : menthe, olive, huile, datte et semoule. La charte couvre le logo, les couleurs, la typographie latine et arabe, 12 icônes au trait, 6 motifs au trait et le packaging.' },
-    meta: { client: 'Berbère', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, patterns, packaging', fr: 'Logo, charte, icônes, motifs, packaging' } },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, icons, patterns, packaging', fr: 'Logo, charte, icônes, motifs, packaging' } },
     count: { en: '27-page guidelines · 6 mockups', fr: 'Charte 27 pages · 6 mockups' },
     groups: [
       { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/berbere/p01.jpg', 'Cover'], ['guides/berbere/p02.jpg', 'Overview'], ['guides/berbere/p03.jpg', 'Brand essence'], ['guides/berbere/p04.jpg', 'Personality'], ['guides/berbere/p06.jpg', 'Reading the logo'], ['guides/berbere/p07.jpg', 'Clear space'], ['guides/berbere/p08.jpg', 'Logo sizes'], ['guides/berbere/p09.jpg', 'Versions'], ['guides/berbere/p10.jpg', 'Logo on backgrounds'], ['guides/berbere/p12.jpg', 'Palette'], ['guides/berbere/p13.jpg', 'Yaz'], ['guides/berbere/p14.jpg', 'Amazigh signs'], ['guides/berbere/p15.jpg', 'Poppins'], ['guides/berbere/p16.jpg', 'Cairo'], ['guides/berbere/p17.jpg', 'Icons'], ['guides/berbere/p18.jpg', 'Main patterns'], ['guides/berbere/p19.jpg', 'Secondary patterns'], ['guides/berbere/p27.jpg', 'End']] },
@@ -139,7 +139,7 @@ var PROJECTS = [
     short: { en: 'Identity for a platform mixing gaming and learning.', fr: 'Identité d’une plateforme entre gaming et apprentissage.' },
     intro: { en: 'Brand identity for an educational platform that bridges gaming and academic excellence. The logo joins a classical building, a game controller and a graduation cap; the system runs from guidelines to stationery, signage and merchandise.',
              fr: 'Identité d’une plateforme éducative qui relie le gaming et l’excellence académique. Le logo réunit un bâtiment classique, une manette et une toque de diplômé ; le système va de la charte à la papeterie, la signalétique et le merchandising.' },
-    meta: { client: 'Gaming School', role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, mockups', fr: 'Logo, charte, mockups' } },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Logo, guidelines, mockups', fr: 'Logo, charte, mockups' } },
     groups: [
       { t: { en: 'Logo', fr: 'Logo' }, cols: 3, logos: true, imgs: [['logos/afc.png', 'Gaming School']] },
       { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 1, narrow: true, imgs: [['guides/guidelines-gaming-school.jpg', 'Gaming School · Guidelines']] }
