@@ -239,7 +239,7 @@ var MOTION_GROUPS = [
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
     items: ['inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
-    items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03', 'afc-film-1', 'afc-film-2', 'afc-film-3'] }
+    items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
 var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'reel-inkonnu', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
 
