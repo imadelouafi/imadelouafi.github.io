@@ -166,6 +166,7 @@ var POSTERS = [
 
 /* ---------- Videos ----------  r = ratio, s = size on the main page */
 var VIDEOS = {
+  'botola-pro': { t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
   'aui-open-doors-landscape': { t: 'Open Doors · Main film', d: 'Al Akhawayn · 16:9', r: '16/9', s: 'f' },
   'aui-open-doors-story': { t: 'Open Doors · Story', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
   'aui-morocco-canada': { t: 'Morocco vs Canada', d: 'Al Akhawayn · 9:16', r: '9/16', s: 't' },
@@ -218,7 +219,7 @@ var BEFORE_AFTER = [
     ]
   }
 ];
-var MAIN_REEL = ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['botola-pro', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
