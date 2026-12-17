@@ -174,7 +174,7 @@ var VIDEOS = {
   'botola-pro': { k: 'concept', t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
   'reel-stormy': { k: 'personal', t: 'Stormy · “It’s true”', d: 'Kelma Podcast · reel 9:16', r: '9/16', s: 's' },
   'reel-business-talk': { k: 'personal', t: 'Business+ Talk #60', d: 'Podcast reel · 9:16', r: '9/16', s: 't' },
-  'reel-inkonnu': { k: 'personal', t: 'Inkonnu · “Ana howa ana”', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
+  'inkonnu-music': { k: 'personal', t: 'Inkonnu · “Ana howa ana”', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
   'reel-dizzy-doc': { k: 'personal', t: 'Dizzy Dros · Documentary cut', d: 'Kelma Podcast · 3 angles · 9:16', r: '9/16', s: 't' },
   'reel-pauseflow': { k: 'personal', t: 'Pause Flow · Philosophy', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
   'inwi-5g': { k: 'concept', t: 'inwi · 5G motion ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 't' },
@@ -235,13 +235,13 @@ var BEFORE_AFTER = [
 var MOTION_TOP = 'botola-pro';
 var MOTION_GROUPS = [
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
-    items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'reel-inkonnu', 'reel-pauseflow'] },
+    items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
     items: ['inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'reel-inkonnu', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
