@@ -11,7 +11,7 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
 var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept' };
 
@@ -473,7 +473,6 @@ function renderIdentity() {
     return '<figure class="logo-tile" data-rv>' + open + '<img src="' + A + 'logos/' + l.f + '" alt="' + esc(l.t) + ' logo" loading="lazy">' + close + '<figcaption><b>' + esc(l.t) + '</b><span>' + esc(tr(l.k)) + '</span></figcaption></figure>';
   });
   tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/zn9a" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:800 clamp(18px,2vw,28px)/1 var(--display);letter-spacing:.02em">ZN9A<sup style="font-size:.4em">®</sup></span></a><figcaption><b>' + ZN9A_LOGO.t + '</b><span>' + esc(tr(ZN9A_LOGO.k)) + '</span></figcaption></figure>');
-  tiles.push('<figure class="logo-tile" data-rv><a class="mark" href="#project/afc" style="--c:#0B0B0C;color:#fff;text-decoration:none"><span style="font:400 clamp(22px,2.6vw,34px)/1 Georgia,serif;letter-spacing:.04em">AFC</span></a><figcaption><b>AFC</b><span>' + (lang === 'fr' ? 'Mode' : 'Fashion') + '</span></figcaption></figure>');
   $('logoGrid').innerHTML = tiles.join('');
 }
 $('logoGrid').addEventListener('click', function (e) {
