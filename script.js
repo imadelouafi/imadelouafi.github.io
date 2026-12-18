@@ -11,7 +11,7 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
 var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept' };
 
