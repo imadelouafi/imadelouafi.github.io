@@ -11,9 +11,9 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
-var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept' };
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept' };
 
 var PROJECTS = [
   {
@@ -49,6 +49,19 @@ var PROJECTS = [
         ['work/aui-4th-july-square.jpg', '4th July · Post 1:1'], ['work/aui-open-doors-landscape.jpg', 'Open Doors · Screen 16:9'], ['work/aui-revolution-landscape.jpg', 'Revolution · Landscape'], ['work/aui-ai-forum-invitation.jpg', 'AI Forum · Invitation']
       ] },
       { t: { en: 'Motion', fr: 'Motion' }, videos: [['aui-open-doors-landscape', 'f'], ['aui-open-doors-story', 't'], ['aui-morocco-canada', 't'], ['aui-open-doors-portrait', 't'], ['aui-throne-day', 'w'], ['aui-throne-day-2', 'w']] }
+    ]
+  },
+  {
+    id: 'sawdaa', cover: 'covers/sawdaa.jpg', title: 'Sawdaa',
+    tag: { en: 'Branding · Packaging', fr: 'Branding · Packaging' },
+    short: { en: 'Specialty coffee, served black.', fr: 'Café de spécialité, servi noir.' },
+    intro: { en: 'Sawdaa (سوداء) means “black”: an identity for a specialty coffee house that serves its coffee without sugar. The wordmark keeps its harakat, and the sukun and the fatha become the brand pattern, while a giant waw carries the posters. Bordeaux, cream, coffee black and sand. The guidelines cover the logo, clear space, versions, colours, type, the pattern and its colourways, then a three-roast packaging range and applications.',
+             fr: 'Sawdaa (سوداء) veut dire « noire » : une identité pour un café de spécialité qui sert son café sans sucre. Le logo garde ses harakat ; le soukoun et la fatha deviennent le motif de la marque, et un waw géant porte les affiches. Bordeaux, crème, noir café et sable. La charte couvre le logo, la zone de protection, les versions, les couleurs, la typographie, le motif et ses déclinaisons, puis une gamme de trois torréfactions et les applications.' },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Brand designer', fr: 'Designer de marque' }, year: '2026', deliv: { en: 'Guidelines, pattern, packaging, applications', fr: 'Charte, motif, packaging, applications' } },
+    count: { en: '13-page guidelines · 9 mockups', fr: 'Charte 13 pages · 9 mockups' },
+    groups: [
+      { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/sawdaa/p01.jpg', 'Cover'],['guides/sawdaa/p02.jpg', 'Brand'],['guides/sawdaa/p03.jpg', 'Logo'],['guides/sawdaa/p04.jpg', 'Manifesto'],['guides/sawdaa/p05.jpg', 'Clear space'],['guides/sawdaa/p06.jpg', 'Versions'],['guides/sawdaa/p07.jpg', 'Colours'],['guides/sawdaa/p08.jpg', 'Typography'],['guides/sawdaa/p09.jpg', 'Harakat pattern'],['guides/sawdaa/p10.jpg', 'Pattern colourways'],['guides/sawdaa/p11.jpg', 'Poster'],['guides/sawdaa/p12.jpg', 'Misuse'],['guides/sawdaa/p13.jpg', 'End']] },
+      { t: { en: 'Applications', fr: 'Applications' }, cols: 3, noCount: true, imgs: [['work/sawdaa-gamme.jpg', 'Three-roast range'], ['work/sawdaa-detail.jpg', 'Pouch detail'], ['work/sawdaa-packaging.jpg', 'Coffee pouch'], ['work/sawdaa-poster.jpg', 'Poster'], ['work/sawdaa-boite.jpg', 'Gift box'], ['work/sawdaa-cartes.jpg', 'Business cards'], ['work/sawdaa-tente.jpg', 'Awning'], ['work/sawdaa-enseigne.jpg', 'Shop sign'], ['work/sawdaa-tote.jpg', 'Tote bag']] }
     ]
   },
   {
@@ -249,6 +262,7 @@ var LOGOS = [
   { f: 'neostreet.png', url: 'https://instagram.com/neostreet__', t: 'NeoStreet', k: { en: 'Streetwear', fr: 'Streetwear' }, c: '#FFFFFF' },
   { f: 'afc.png', go: 'gaming-school', t: 'Gaming School', k: { en: 'Education', fr: 'Éducation' }, c: '#FFFFFF' },
   { f: 'fast-go.png', go: 'fast-go', t: 'Fast Go Delivery', k: { en: 'Delivery', fr: 'Livraison' }, c: '#FCEEDB' },
+  { f: 'sawdaa.png', go: 'sawdaa', t: 'Sawdaa', k: { en: 'Coffee house', fr: 'Café' }, c: '#490B0C' },
   { f: 'berbere.png', go: 'berbere', t: 'Berbère', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#FFFFFF' },
   { f: 'mini-puzzle.png', guide: 'guidelines-mini-puzzle.jpg', t: 'Mini Puzzle', k: { en: 'Kids brand', fr: 'Marque enfants' }, c: '#E6E7E8' }
 ];
