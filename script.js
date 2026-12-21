@@ -206,7 +206,6 @@ var VIDEOS = {
   'aui-open-doors-portrait': { k: 'client', t: 'Open Doors · Post', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
   'aui-throne-day': { k: 'client', t: 'Throne Day', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
   'aui-throne-day-2': { k: 'client', t: 'Throne Day · Gold', d: 'Al Akhawayn · 4:5', r: '4/5', s: 's' },
-  'afl-germany-history': { t: 'Germany’s road to defeat', d: 'Editorial · motion poster', r: '1/1', s: 's' },
   'montagnes-01': { k: 'client', t: 'Cocktails & kitchen', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
   'montagnes-03': { k: 'client', t: 'Cocktails', d: 'Les Montagnes · 16:9', r: '16/9', s: 'w' },
   'afc-film-1': { k: 'client', t: 'AFC · Film 01', d: 'AI fashion film · 1:1', r: '1/1', s: 't' },
@@ -257,11 +256,11 @@ var MOTION_GROUPS = [
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
     items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
-    items: ['botola-pro', 'youcan-ad', 'inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
+    items: ['botola-pro', 'youcan-ad', 'inwi-5g', 'aicha-collage-ad'] },
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
