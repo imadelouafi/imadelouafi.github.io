@@ -163,7 +163,12 @@ var PROJECTS = [
 /* ---------- "More posters" section (main page) ----------
    c: editorial | concept     wide: true for landscape posters */
 var POSTERS = [
+  { f: 'youcan-1.jpg', t: 'YouCan · E-commerce (concept)', c: 'concept' },
+  { f: 'atelier-post.jpg', t: 'L’art commence ici · Creative workshop', c: 'concept' },
   { f: 'afl-beyond-the-rhythm.jpg', t: 'Beyond the Rhythm · Roots of Morocco', c: 'editorial' },
+  { f: 'youcan-2.jpg', t: 'YouCan · E-commerce (concept)', c: 'concept' },
+  { f: 'atelier-story.jpg', t: 'The art starts here · Creative workshop', c: 'concept' },
+  { f: 'youcan-3.jpg', t: 'YouCan · E-commerce (concept)', c: 'concept' },
   { f: 'afl-fez.jpg', t: 'FEZ · Rooted in History', c: 'editorial' },
   { f: 'afl-language-of-structure.jpg', t: 'The Language of Structure · Mostakbal', c: 'editorial' },
   { f: 'afl-dostoevsky.jpg', t: 'Fyodor Dostoevsky', c: 'editorial' },
@@ -191,6 +196,7 @@ var VIDEOS = {
   'inkonnu-music': { k: 'personal', t: 'Inkonnu · “Ana howa ana”', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
   'reel-dizzy-doc': { k: 'personal', t: 'Dizzy Dros · Documentary cut', d: 'Kelma Podcast · 3 angles · 9:16', r: '9/16', s: 't' },
   'reel-pauseflow': { k: 'personal', t: 'Pause Flow · Philosophy', d: 'Farouk Life · reel 9:16', r: '9/16', s: 's' },
+  'youcan-ad': { k: 'concept', t: 'YouCan · Motion ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 't' },
   'inwi-5g': { k: 'concept', t: 'inwi · 5G motion ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 't' },
   'aicha-collage-ad': { k: 'concept', t: 'Aicha · Collage ad', d: 'Concept ad · unofficial · 9:16', r: '9/16', s: 's' },
   'aui-open-doors-landscape': { k: 'client', t: 'Open Doors · Main film', d: 'Al Akhawayn · 16:9', r: '16/9', s: 'f' },
@@ -251,11 +257,11 @@ var MOTION_GROUPS = [
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
     items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
-    items: ['botola-pro', 'inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
+    items: ['botola-pro', 'youcan-ad', 'inwi-5g', 'aicha-collage-ad', 'afl-germany-history'] },
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'afl-germany-history', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
