@@ -216,23 +216,6 @@ var VIDEOS = {
    cuts = the pieces of the raw clip kept in the edit, in frames [start, end) at fps — lets the raw follow the edit. */
 var BEFORE_AFTER = [
   {
-    id: 'nike-lmarka', title: 'Nike · Lmarka EP01', r: '9/16', fps: 30,
-    tag: { en: 'YouTube series hook · After Effects', fr: 'Hook de série YouTube · After Effects' },
-    labels: { before: { en: 'voice only', fr: 'voix seule' }, after: { en: 'motion design', fr: 'motion design' } },
-    intro: { en: 'The hook of “Lmarka”, a YouTube series in Moroccan Darija about how big brands really work. I started with nothing but a voice-over and built every frame on top of it: each word, cut and sound timed to the voice.',
-             fr: 'Le hook de « Lmarka », une série YouTube en darija marocaine sur le fonctionnement des grandes marques. Je suis parti d’une simple voix off et j’ai construit chaque image dessus : chaque mot, chaque coupe et chaque son calés sur la voix.' },
-    link: { url: 'https://youtu.be/P8TF1Im0Ywg', en: 'Watch the full episode on YouTube', fr: 'Voir l’épisode complet sur YouTube' },
-    steps: [
-      { en: 'Script and research written in Darija', fr: 'Script et recherche écrits en darija' },
-      { en: 'AI voice-over, directed line by line', fr: 'Voix off IA, dirigée phrase par phrase' },
-      { en: 'Art direction — archive collage: aged paper, cut-out photos, tape', fr: 'Direction artistique — collage d’archives : papier vieilli, photos découpées, scotch' },
-      { en: 'Kinetic Arabic typography synced to every word', fr: 'Typographie arabe animée, calée sur chaque mot' },
-      { en: 'Camera moves and transitions on the beats', fr: 'Mouvements de caméra et transitions sur le rythme' },
-      { en: 'Sound design and music mix under the voice', fr: 'Sound design et mixage de la musique sous la voix' },
-      { en: '16:9 for YouTube and 9:16 for Reels from one timeline', fr: '16:9 pour YouTube et 9:16 pour les Reels depuis une seule timeline' }
-    ]
-  },
-  {
     id: 'twins', title: 'Twins', r: '9/16', fps: 25, v: '-v2',
     tag: { en: 'Talking-head reel · After Effects', fr: 'Reel face caméra · After Effects' },
     intro: { en: 'A raw phone clip turned into a reel that holds attention: tighter pacing, animated Arabic captions, depth and a branded finish.',
@@ -247,6 +230,23 @@ var BEFORE_AFTER = [
       { en: 'Colour grade — darker, cooler background', fr: 'Étalonnage — fond plus sombre et plus froid' },
       { en: 'Sound design — SFX on key moments', fr: 'Sound design — SFX sur les moments clés' },
       { en: 'End card — animated OUAFI logo', fr: 'Carton de fin — logo OUAFI animé' }
+    ]
+  },
+  {
+    id: 'nike-lmarka', title: 'Nike · Lmarka EP01', r: '9/16', fps: 30,
+    tag: { en: 'YouTube series hook · After Effects', fr: 'Hook de série YouTube · After Effects' },
+    labels: { before: { en: 'voice only', fr: 'voix seule' }, after: { en: 'motion design', fr: 'motion design' } },
+    intro: { en: 'The hook of “Lmarka”, a YouTube series in Moroccan Darija about how big brands really work. I started with nothing but a voice-over and built every frame on top of it: each word, cut and sound timed to the voice.',
+             fr: 'Le hook de « Lmarka », une série YouTube en darija marocaine sur le fonctionnement des grandes marques. Je suis parti d’une simple voix off et j’ai construit chaque image dessus : chaque mot, chaque coupe et chaque son calés sur la voix.' },
+    link: { url: 'https://youtu.be/P8TF1Im0Ywg', en: 'Watch the full episode on YouTube', fr: 'Voir l’épisode complet sur YouTube' },
+    steps: [
+      { en: 'Script and research written in Darija', fr: 'Script et recherche écrits en darija' },
+      { en: 'AI voice-over, directed line by line', fr: 'Voix off IA, dirigée phrase par phrase' },
+      { en: 'Art direction — archive collage: aged paper, cut-out photos, tape', fr: 'Direction artistique — collage d’archives : papier vieilli, photos découpées, scotch' },
+      { en: 'Kinetic Arabic typography synced to every word', fr: 'Typographie arabe animée, calée sur chaque mot' },
+      { en: 'Camera moves and transitions on the beats', fr: 'Mouvements de caméra et transitions sur le rythme' },
+      { en: 'Sound design and music mix under the voice', fr: 'Sound design et mixage de la musique sous la voix' },
+      { en: '16:9 for YouTube and 9:16 for Reels from one timeline', fr: '16:9 pour YouTube et 9:16 pour les Reels depuis une seule timeline' }
     ]
   }
 ];
