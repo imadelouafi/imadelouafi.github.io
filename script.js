@@ -59,18 +59,28 @@ var PROJECTS = [
              fr: 'Dar Al Basira (دار البصيرة) est une campagne d’affiches pour une clinique des yeux fictive. Chaque affiche confie le message à un objet : des lunettes qui rendent net un titre flou, un fil qui devient une partie du mot, une paire de lunettes debout comme un sablier, et un soleil qui s’adoucit derrière les verres.' },
     meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction and design', fr: 'Direction artistique et design' }, year: '2026', deliv: { en: 'Four posters, bus shelter format', fr: 'Quatre affiches, format abribus' } },
     count: { en: '4 posters · 2 mockups', fr: '4 affiches · 2 mockups' },
-    story: [
-      { t: { en: 'The brief', fr: 'Le brief' },
-        p: { en: 'Get people who keep postponing their eye test to finally book it.', fr: 'Convaincre ceux qui repoussent toujours leur examen de la vue de prendre enfin rendez-vous.' } },
-      { t: { en: 'The idea', fr: 'L’idée' },
-        p: { en: 'Say it with the object, then with the words. One everyday object per poster, on one clean orange light.', fr: 'Le dire avec l’objet, puis avec les mots. Un objet du quotidien par affiche, sur une seule lumière orange.' } },
-      { t: { en: 'The voice', fr: 'Le ton' },
-        p: { en: 'Darija, the way people actually speak, short enough to read while walking past.', fr: 'La darija, comme les gens la parlent, assez courte pour être lue en passant.' } }
+    /* page laid out as one continuous presentation (see boardsHTML) */
+    boards: [
+      { k: 'cover', img: 'work/dar-albasira-cover-wide.jpg', small: 'covers/dar-albasira.jpg', t: 'Dar Al Basira' },
+      { k: 'full', img: 'work/dar-albasira-wall.jpg', t: 'Street wall' },
+      { k: 'idea', h: { en: 'Say it with the object.<br>Then with the words.', fr: 'Le dire avec l’objet.<br>Puis avec les mots.' }, facts: [
+        [{ en: 'The brief', fr: 'Le brief' }, { en: 'A concept project for a fictional eye clinic: get people who keep postponing their eye test to book it.', fr: 'Un projet concept pour une clinique des yeux fictive : convaincre ceux qui repoussent toujours leur examen de prendre rendez-vous.' }],
+        [{ en: 'The idea', fr: 'L’idée' }, { en: 'One everyday object per poster. Glasses, a needle, an hourglass, the sun. Each one shows the message.', fr: 'Un objet du quotidien par affiche. Des lunettes, une aiguille, un sablier, le soleil. Chacun montre le message.' }],
+        [{ en: 'The voice', fr: 'Le ton' }, { en: 'Darija, the way people actually speak. Short enough to read while walking past.', fr: 'La darija, comme les gens la parlent. Assez courte pour être lue en passant.' }]] },
+      { k: 'poster', img: 'work/dar-albasira-mdebbeba.jpg', n: '1 / 4', tag: { en: 'Eye test', fr: 'Examen de la vue' }, h: { en: 'World looking blurry?', fr: 'Le monde est flou ?' }, p: { en: 'The headline is out of focus. Look through the glasses and the answer turns sharp: “now it’s clear”.', fr: 'Le titre est flou. À travers les lunettes, la réponse devient nette : « maintenant, c’est clair ».' } },
+      { k: 'poster', dark: true, img: 'work/dar-albasira-khit.jpg', n: '2 / 4', tag: { en: 'Reading glasses', fr: 'Lunettes de lecture' }, h: { en: 'In on the first try.', fr: 'Du premier coup.' }, p: { en: 'Threading a needle is where many people first notice their close-up vision slipping. The thread also stretches the word.', fr: 'C’est en enfilant une aiguille que beaucoup remarquent que leur vue de près baisse. Le fil étire aussi le mot.' } },
+      { k: 'poster', img: 'work/dar-albasira-10-minutes.jpg', n: '3 / 4', tag: { en: 'Eye test', fr: 'Examen de la vue' }, h: { en: '10 minutes.', fr: '10 minutes.' }, p: { en: 'A pair of glasses standing up becomes an hourglass. That is all the time an eye test takes.', fr: 'Une paire de lunettes debout devient un sablier. C’est tout le temps que prend l’examen.' } },
+      { k: 'poster', dark: true, img: 'work/dar-albasira-chems.jpg', n: '4 / 4', tag: { en: 'Sunglasses', fr: 'Lunettes de soleil' }, h: { en: 'The sun, on your terms.', fr: 'Le soleil, à vos conditions.' }, p: { en: 'Bright outside the frame, calm behind the lenses. The product benefit is visible without a word.', fr: 'Éblouissant hors du cadre, doux derrière les verres. Le bénéfice se voit sans un mot.' } },
+      { k: 'full', img: 'work/dar-albasira-details.jpg', t: 'Details' },
+      { k: 'system', colors: [['#7A1E02', { en: 'Ember', fr: 'Braise' }, 1], ['#E2590F', { en: 'Clinic orange', fr: 'Orange clinique' }, 1], ['#FFB43C', { en: 'Sun', fr: 'Soleil' }], ['#FFF1DC', { en: 'Cream', fr: 'Crème' }]],
+        type: [['work/dar-albasira-type-1.png', { en: 'Headline: Qahwa Arabic Black', fr: 'Titre : Qahwa Arabic Black' }, 'دخل'], ['work/dar-albasira-type-2.png', { en: 'Second line: Alexandria Light', fr: 'Deuxième ligne : Alexandria Light' }, 'من المرة اللولة']],
+        logo: ['work/dar-albasira-logo.png', { en: 'Logo and details:<br>PP Neue Montreal Arabic', fr: 'Logo et détails :<br>PP Neue Montreal Arabic' }, 'دار البصيرة'] },
+      { k: 'full', img: 'work/dar-albasira-bus.jpg', t: 'Bus shelter' }
     ],
     groups: [
       { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/dar-albasira-mdebbeba.jpg', 'World looking blurry? Now it’s clear'], ['work/dar-albasira-khit.jpg', 'In on the first try'], ['work/dar-albasira-10-minutes.jpg', '10 minutes for an eye test'], ['work/dar-albasira-chems.jpg', 'The sun, on your terms']] },
-      { t: { en: 'In the street', fr: 'Dans la rue' }, cols: 1, wide: true, noCount: true, imgs: [['work/dar-albasira-wall.jpg', 'Street wall'], ['work/dar-albasira-bus.jpg', 'Bus shelter']] },
-      { t: { en: 'Details and system', fr: 'Détails et système' }, cols: 1, wide: true, noCount: true, imgs: [['work/dar-albasira-details.jpg', 'Details'], ['work/dar-albasira-system.jpg', 'Colours, type and logo']] }
+      { t: { en: 'In the street', fr: 'Dans la rue' }, cols: 1, noCount: true, imgs: [['work/dar-albasira-wall.jpg', 'Street wall'], ['work/dar-albasira-bus.jpg', 'Bus shelter']] },
+      { t: { en: 'Details and system', fr: 'Détails et système' }, cols: 1, noCount: true, imgs: [['work/dar-albasira-details.jpg', 'Details'], ['work/dar-albasira-system.jpg', 'Colours, type and logo']] }
     ]
   },
   {
@@ -536,23 +546,43 @@ function renderAll() {
    PROJECT PAGE
    ========================================================= */
 var caseView = $('caseView'), caseBody = $('caseBody'), caseOpen = null, caseImgs = [];
+/* a project page as one continuous presentation: boards stacked edge to edge, real text so it stays readable on a phone */
+function boardsHTML(p) {
+  function pic(src, t, cls, first) {
+    var k = caseImgs.length; caseImgs.push({ src: A + src, t: t });
+    return '<img class="' + (cls || '') + '" data-ci="' + k + '" tabindex="0" role="button" src="' + A + src + '" alt="' + esc(t) + '"' + (first ? '' : ' loading="lazy"') + '>';
+  }
+  return '<h1 class="bd-h1">' + esc(p.title) + '</h1><div class="bds">' + p.boards.map(function (b) {
+    if (b.k === 'cover') return '<section class="bd bd-cover"><picture><source media="(max-width:820px)" srcset="' + A + b.small + '">' + pic(b.img, b.t, '', true) + '</picture></section>';
+    if (b.k === 'full') return '<section class="bd bd-full">' + pic(b.img, b.t) + '</section>';
+    if (b.k === 'idea') return '<section class="bd bd-idea"><h2>' + tr(b.h) + '</h2><div class="bd-facts">' + b.facts.map(function (f) { return '<div><h3>' + esc(tr(f[0])) + '</h3><p>' + esc(tr(f[1])) + '</p></div>'; }).join('') + '</div></section>';
+    if (b.k === 'poster') return '<section class="bd bd-poster' + (b.dark ? ' dark' : '') + '">' + pic(b.img, tr(b.h)) + '<div class="bd-txt"><div class="bd-top"><span>' + b.n + '</span><span>' + esc(tr(b.tag)) + '</span></div><div><h2>' + esc(tr(b.h)) + '</h2><p>' + esc(tr(b.p)) + '</p></div></div></section>';
+    if (b.k === 'system') return '<section class="bd bd-system"><div class="bd-colors">' + b.colors.map(function (c) { return '<div style="background:' + c[0] + '"' + (c[2] ? ' class="lt"' : '') + '><span>' + esc(tr(c[1])) + '</span><span>' + c[0] + '</span></div>'; }).join('') + '</div><div class="bd-type">' +
+      b.type.map(function (t, i) { return '<div><img class="bd-t' + (i + 1) + '" src="' + A + t[0] + '" alt="' + t[2] + '" loading="lazy"><span>' + esc(tr(t[1])) + '</span></div>'; }).join('') +
+      '<div class="bd-logo"><span>' + tr(b.logo[1]) + '</span><img src="' + A + b.logo[0] + '" alt="' + b.logo[2] + '" loading="lazy"></div></div></section>';
+    return '';
+  }).join('') + '</div>';
+}
 function openCase(id, keepScroll) {
   var list = pages();
   var i = list.findIndex(function (p) { return p.id === id; });
   if (i < 0) return;
   var p = list[i], next = list[(i + 1) % list.length], m = p.meta;
   caseImgs = [{ src: A + p.cover, t: p.title }];
-  var h = '<p class="cs-tag">' + esc(tr(p.tag)) + '</p><h1 class="cs-title">' + esc(p.title) + '</h1><p class="cs-intro">' + esc(tr(p.intro)) + '</p>' +
+  var meta = '<dl class="cs-meta"><div><dt>' + u('client') + '</dt><dd>' + esc(tr(m.client)) + '</dd></div><div><dt>' + u('role') + '</dt><dd>' + esc(tr(m.role)) + '</dd></div>' +
+    '<div><dt>' + u('year') + '</dt><dd>' + esc(m.year) + '</dd></div><div><dt>' + u('deliv') + '</dt><dd>' + esc(tr(m.deliv)) + '</dd></div></dl>';
+  if (p.boards) caseImgs = [];
+  caseBody.classList.toggle('has-boards', !!p.boards);
+  var h = p.boards ? boardsHTML(p) + '<div class="bd-end">' + meta : '<p class="cs-tag">' + esc(tr(p.tag)) + '</p><h1 class="cs-title">' + esc(p.title) + '</h1><p class="cs-intro">' + esc(tr(p.intro)) + '</p>' +
     (p.link ? '<div class="cs-links"><a class="btn" href="' + p.link[1] + '" target="_blank" rel="noopener">' + esc(p.link[0]) + '</a></div>' : '') +
-    '<dl class="cs-meta"><div><dt>' + u('client') + '</dt><dd>' + esc(tr(m.client)) + '</dd></div><div><dt>' + u('role') + '</dt><dd>' + esc(tr(m.role)) + '</dd></div>' +
-    '<div><dt>' + u('year') + '</dt><dd>' + esc(m.year) + '</dd></div><div><dt>' + u('deliv') + '</dt><dd>' + esc(tr(m.deliv)) + '</dd></div></dl>' +
+    meta +
     '<figure class="cs-cover" data-ci="0"><img src="' + A + p.cover + '" alt="' + esc(p.title) + '"></figure>';
   if (p.numbers) h += '<dl class="cs-nums">' + p.numbers.map(function (n) { return '<div><dt>' + esc(n[0]) + '</dt><dd>' + esc(tr(n[1])) + '</dd></div>'; }).join('') + '</dl>';
   if (p.story) h += '<div class="cs-story">' + p.story.map(function (s) { return '<div><h3>' + esc(tr(s.t)) + '</h3><p>' + esc(tr(s.p)) + '</p></div>'; }).join('') + '</div>';
-  p.groups.forEach(function (g) {
+  if (!p.boards) p.groups.forEach(function (g) {
     h += '<section class="cs-group"><h3>' + esc(tr(g.t)) + '</h3>' + (g.note ? '<p class="cs-note">' + esc(tr(g.note)) + '</p>' : '<p class="cs-note"></p>');
     if (g.imgs) {
-      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + (g.pages ? ' pages' : '') + (g.wide ? ' wide' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
+      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + (g.pages ? ' pages' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
       g.imgs.forEach(function (im) {
         var k = caseImgs.length; caseImgs.push({ src: A + im[0], t: im[1], tall: !!g.narrow });
         h += '<figure data-ci="' + k + '"' + (g.fill ? ' class="fill"' : '') + '><img src="' + A + im[0] + '" alt="' + esc(im[1]) + '" loading="lazy"></figure>';
@@ -564,7 +594,7 @@ function openCase(id, keepScroll) {
     }
     h += '</section>';
   });
-  h += '<button class="cs-next" type="button" data-next="' + next.id + '"><span>' + u('next') + ' →</span><b>' + esc(next.title) + '</b></button>';
+  h += '<button class="cs-next" type="button" data-next="' + next.id + '"><span>' + u('next') + ' →</span><b>' + esc(next.title) + '</b></button>' + (p.boards ? '</div>' : '');
   caseBody.innerHTML = h;
   caseBody.querySelectorAll('[data-rv]').forEach(function (e) { e.removeAttribute('data-rv'); });
   $('caseCount').textContent = (i + 1) + ' ' + u('of') + ' ' + list.length;
