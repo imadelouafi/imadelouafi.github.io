@@ -508,3 +508,5 @@ h2{font:700 clamp(40px,6vw,72px)/1 var(--display);letter-spacing:-.04em;margin:0
   .logos.compact{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
   .logos.compact figcaption span{display:none}
 }
+/* landscape images, one per row on every screen */
+.cs-grid.wide{--cols:1!important}

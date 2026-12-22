@@ -11,9 +11,9 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'dar-albasira', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
-var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept' };
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept' };
 
 var PROJECTS = [
   {
@@ -49,6 +49,28 @@ var PROJECTS = [
         ['work/aui-4th-july-square.jpg', '4th July · Post 1:1'], ['work/aui-open-doors-landscape.jpg', 'Open Doors · Screen 16:9'], ['work/aui-revolution-landscape.jpg', 'Revolution · Landscape'], ['work/aui-ai-forum-invitation.jpg', 'AI Forum · Invitation']
       ] },
       { t: { en: 'Motion', fr: 'Motion' }, videos: [['aui-open-doors-landscape', 'f'], ['aui-open-doors-story', 't'], ['aui-morocco-canada', 't'], ['aui-open-doors-portrait', 't'], ['aui-throne-day', 'w'], ['aui-throne-day-2', 'w']] }
+    ]
+  },
+  {
+    id: 'dar-albasira', cover: 'covers/dar-albasira.jpg', title: 'Dar Al Basira',
+    tag: { en: 'Poster campaign · Art direction', fr: 'Campagne d’affiches · Direction artistique' },
+    short: { en: 'Four posters for an eye clinic, in Darija.', fr: 'Quatre affiches pour une clinique des yeux, en darija.' },
+    intro: { en: 'Dar Al Basira (دار البصيرة) is a poster campaign for a fictional eye clinic. Each poster gives the message to one object: glasses that sharpen a blurred headline, a thread that becomes part of the word, a pair of glasses standing up as an hourglass, and a sun that turns calm behind the lenses.',
+             fr: 'Dar Al Basira (دار البصيرة) est une campagne d’affiches pour une clinique des yeux fictive. Chaque affiche confie le message à un objet : des lunettes qui rendent net un titre flou, un fil qui devient une partie du mot, une paire de lunettes debout comme un sablier, et un soleil qui s’adoucit derrière les verres.' },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction and design', fr: 'Direction artistique et design' }, year: '2026', deliv: { en: 'Four posters, bus shelter format', fr: 'Quatre affiches, format abribus' } },
+    count: { en: '4 posters · 2 mockups', fr: '4 affiches · 2 mockups' },
+    story: [
+      { t: { en: 'The brief', fr: 'Le brief' },
+        p: { en: 'Get people who keep postponing their eye test to finally book it.', fr: 'Convaincre ceux qui repoussent toujours leur examen de la vue de prendre enfin rendez-vous.' } },
+      { t: { en: 'The idea', fr: 'L’idée' },
+        p: { en: 'Say it with the object, then with the words. One everyday object per poster, on one clean orange light.', fr: 'Le dire avec l’objet, puis avec les mots. Un objet du quotidien par affiche, sur une seule lumière orange.' } },
+      { t: { en: 'The voice', fr: 'Le ton' },
+        p: { en: 'Darija, the way people actually speak, short enough to read while walking past.', fr: 'La darija, comme les gens la parlent, assez courte pour être lue en passant.' } }
+    ],
+    groups: [
+      { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/dar-albasira-mdebbeba.jpg', 'World looking blurry? Now it’s clear'], ['work/dar-albasira-khit.jpg', 'In on the first try'], ['work/dar-albasira-10-minutes.jpg', '10 minutes for an eye test'], ['work/dar-albasira-chems.jpg', 'The sun, on your terms']] },
+      { t: { en: 'In the street', fr: 'Dans la rue' }, cols: 1, wide: true, noCount: true, imgs: [['work/dar-albasira-wall.jpg', 'Street wall'], ['work/dar-albasira-bus.jpg', 'Bus shelter']] },
+      { t: { en: 'Details and system', fr: 'Détails et système' }, cols: 1, wide: true, noCount: true, imgs: [['work/dar-albasira-details.jpg', 'Details'], ['work/dar-albasira-system.jpg', 'Colours, type and logo']] }
     ]
   },
   {
@@ -530,7 +552,7 @@ function openCase(id, keepScroll) {
   p.groups.forEach(function (g) {
     h += '<section class="cs-group"><h3>' + esc(tr(g.t)) + '</h3>' + (g.note ? '<p class="cs-note">' + esc(tr(g.note)) + '</p>' : '<p class="cs-note"></p>');
     if (g.imgs) {
-      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + (g.pages ? ' pages' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
+      h += '<div class="cs-grid' + (g.logos ? ' logos-v' : '') + (g.even ? ' even' : '') + (g.pages ? ' pages' : '') + (g.wide ? ' wide' : '') + '" style="--cols:' + (g.cols || 3) + (g.narrow ? ';max-width:760px' : '') + '">';
       g.imgs.forEach(function (im) {
         var k = caseImgs.length; caseImgs.push({ src: A + im[0], t: im[1], tall: !!g.narrow });
         h += '<figure data-ci="' + k + '"' + (g.fill ? ' class="fill"' : '') + '><img src="' + A + im[0] + '" alt="' + esc(im[1]) + '" loading="lazy"></figure>';
