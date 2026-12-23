@@ -643,3 +643,16 @@ h2{font:700 clamp(40px,6vw,72px)/1 var(--display);letter-spacing:-.04em;margin:0
   .bd-last h2{font-size:clamp(24px,7cqw,44px)}
   .bd-last>div{left:20px;right:20px;bottom:18px}.bd-last>div img{height:34px}
 }
+
+/* computer screens: a whole board always fits between the top bar (65px) and the bottom of the window */
+@media (min-width:821px){
+  .bds{--stage:#FFF1DC;max-width:clamp(900px,(100svh - 65px - 48px)*16/9,1760px);background:var(--stage);box-shadow:0 0 0 100vmax var(--stage);clip-path:inset(0 -100vmax);padding-block:24px}
+  .bds.night{--stage:#0F0620;display:grid;gap:48px}
+  .night .bd-pair{grid-template-columns:repeat(2,calc(860*var(--u)));justify-content:center;gap:calc(180*var(--u));padding:calc(48*var(--u)) 0 calc(36*var(--u))}
+  .night .bd-pair h2{font-size:calc(54*var(--u));margin-top:calc(24*var(--u))}
+  .night .bd-pair p{font-size:max(13px,33*var(--u));line-height:1.4;margin-top:calc(8*var(--u));max-width:none}
+  .night .bd-letters>div{align-items:center;padding-block:calc(38*var(--u))}
+  .night .bd-letters h2{font-size:calc(84*var(--u))}
+  .night .bd-letters p{font-size:max(13px,36*var(--u))}
+  .night .bd-letters img{aspect-ratio:2400/1084;object-fit:cover;object-position:50% 40%}
+}
