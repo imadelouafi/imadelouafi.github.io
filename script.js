@@ -126,7 +126,7 @@ var PROJECTS = [
       { k: 'letters', img: 'work/n3as-letters.jpg', t: 'Lettering details', h: { en: 'The stretch does the talking.', fr: 'C’est l’étirement qui parle.' }, p: { en: 'Arabic can lengthen the line between two letters. Here that line bends, charges and buys five more minutes.', fr: 'L’arabe peut allonger le trait entre deux lettres. Ici, ce trait se plie, se recharge et gagne cinq minutes.' } },
       { k: 'night', colors: [['#170A2E', { en: 'Midnight', fr: 'Minuit' }, 1], ['#47228A', { en: 'Deep sleep', fr: 'Sommeil profond' }, 1], ['#8A55DE', { en: 'Pillow', fr: 'Oreiller' }, 1], ['#FFC533', { en: 'Lamp', fr: 'Lampe' }], ['#FBF3E4', { en: 'Sheet', fr: 'Drap' }]],
         logo: ['work/n3as-logo.svg', 'نعاس', { en: 'Logo: a head on a pillow', fr: 'Logo : une tête posée sur un oreiller' }],
-        type: [['مرتاح', { en: 'Headline: Alexandria SemiBold', fr: 'Titre : Alexandria SemiBold' }], ['حتى البيضة ما تهرسات', { en: 'Second line: Alexandria Light', fr: 'Deuxième ligne : Alexandria Light' }]] },
+        type: [['مرتاح', { en: 'Headline: Alexandria SemiBold', fr: 'Titre : Alexandria SemiBold' }], ['حتى البيضة ما تهرساتش', { en: 'Second line: Alexandria Light', fr: 'Deuxième ligne : Alexandria Light' }]] },
       { k: 'end', img: 'work/n3as-night.jpg', t: 'Sleeping egg', h: { en: 'Good night.', fr: 'Bonne nuit.' }, logo: 'work/n3as-ouafi.png' }
     ],
     groups: [
