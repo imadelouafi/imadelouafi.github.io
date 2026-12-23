@@ -101,7 +101,7 @@ var PROJECTS = [
     ]
   },
   {
-    id: 'n3as', cover: 'covers/n3as.jpg', title: 'N3as',
+    id: 'n3as', cover: 'covers/n3as-v2.jpg', title: 'N3as',
     tag: { en: 'Poster campaign · Lettering', fr: 'Campagne d’affiches · Lettering' },
     short: { en: 'Four posters for a mattress brand, in Darija.', fr: 'Quatre affiches pour une marque de matelas, en darija.' },
     intro: { en: 'N3as (نعاس, “sleep”) is a poster campaign for a fictional mattress and pillow brand. In each poster an object takes the sleeper’s place: a bent nail, a pillow on charge, an alarm clock that overslept and an egg having a nap.',
