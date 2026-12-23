@@ -11,10 +11,14 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'dar-albasira', 'sawdaa', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'dar-albasira', 'sawdaa', 'n3as', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
-var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept' };
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept', 'n3as': 'concept' };
 
+/* a yellow word whose "i" has a small rising sun for a dot (N3as) */
+function sunWord(a, b) {
+  return '<span class="sun-w" role="img" aria-label="' + a + 'i' + b + '">' + a + 'ı<i class="sun-d"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="17"/><path d="M-32 0H-46M-22.6-22.6L-32.5-32.5M0-32V-46M22.6-22.6L32.5-32.5M32 0H46"/></svg></i>' + b + '</span>';
+}
 var PROJECTS = [
   {
     id: 'al-akhawayn', cover: 'covers/open-doors.jpg', title: 'Al Akhawayn University',
@@ -94,6 +98,40 @@ var PROJECTS = [
     groups: [
       { t: { en: 'Brand guidelines', fr: 'Charte graphique' }, cols: 3, pages: true, noCount: true, imgs: [['guides/sawdaa/p01.jpg', 'Cover'],['guides/sawdaa/p02.jpg', 'Brand'],['guides/sawdaa/p03.jpg', 'Logo'],['guides/sawdaa/p04.jpg', 'Manifesto'],['guides/sawdaa/p05.jpg', 'Clear space'],['guides/sawdaa/p06.jpg', 'Versions'],['guides/sawdaa/p07.jpg', 'Colours'],['guides/sawdaa/p08.jpg', 'Typography'],['guides/sawdaa/p09.jpg', 'Harakat pattern'],['guides/sawdaa/p10.jpg', 'Pattern colourways'],['guides/sawdaa/p11.jpg', 'Poster'],['guides/sawdaa/p12.jpg', 'Misuse'],['guides/sawdaa/p13.jpg', 'End']] },
       { t: { en: 'Applications', fr: 'Applications' }, cols: 3, noCount: true, imgs: [['work/sawdaa-gamme.jpg', 'Three-roast range'], ['work/sawdaa-detail.jpg', 'Pouch detail'], ['work/sawdaa-packaging.jpg', 'Coffee pouch'], ['work/sawdaa-poster.jpg', 'Poster'], ['work/sawdaa-boite.jpg', 'Gift box'], ['work/sawdaa-cartes.jpg', 'Business cards'], ['work/sawdaa-tente.jpg', 'Awning'], ['work/sawdaa-enseigne.jpg', 'Shop sign'], ['work/sawdaa-tote.jpg', 'Tote bag']] }
+    ]
+  },
+  {
+    id: 'n3as', cover: 'covers/n3as.jpg', title: 'N3as',
+    tag: { en: 'Poster campaign · Lettering', fr: 'Campagne d’affiches · Lettering' },
+    short: { en: 'Four posters for a mattress brand, in Darija.', fr: 'Quatre affiches pour une marque de matelas, en darija.' },
+    intro: { en: 'N3as (نعاس, “sleep”) is a poster campaign for a fictional mattress and pillow brand. In each poster an object takes the sleeper’s place: a bent nail, a pillow on charge, an alarm clock that overslept and an egg having a nap.',
+             fr: 'N3as (نعاس, « sommeil ») est une campagne d’affiches pour une marque fictive de matelas et d’oreillers. Sur chaque affiche, un objet prend la place du dormeur : un clou tordu, un oreiller en charge, un réveil qui ne s’est pas réveillé et un œuf qui fait la sieste.' },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction, copy and design', fr: 'Direction artistique, rédaction et design' }, year: '2026', deliv: { en: 'Four posters, shop window', fr: 'Quatre affiches, vitrine' } },
+    count: { en: '4 posters · 1 mockup', fr: '4 affiches · 1 mockup' },
+    theme: 'night',
+    boards: [
+      { k: 'cover', img: 'work/n3as-vitrine.jpg', small: 'work/n3as-vitrine.jpg', t: 'N3as, shop window' },
+      { k: 'idea', sign: 'work/n3as-ouafi.png', h: { en: 'It’s not you.<br>It’s the mattress.', fr: 'Ce n’est pas vous.<br>C’est le matelas.' }, facts: [
+        [{ en: 'The brief', fr: 'Le brief' }, { en: 'A concept project for a fictional mattress brand. People wake up tired and blame their age or their job. The posters blame the bed.', fr: 'Un projet concept pour une marque de matelas fictive. On se réveille fatigué et on accuse l’âge ou le travail. Les affiches accusent le lit.' }],
+        [{ en: 'The idea', fr: 'L’idée' }, { en: 'No sleeping models. An object takes the sleeper’s place and has the same problem, or the same luck.', fr: 'Pas de mannequin endormi. Un objet prend la place du dormeur, avec le même problème ou la même chance.' }],
+        [{ en: 'The voice', fr: 'Le ton' }, { en: 'Darija, dry and a little cheeky, like a friend who has already changed their mattress.', fr: 'La darija, sèche et un peu moqueuse, comme un ami qui a déjà changé de matelas.' }]] },
+      { k: 'scene', sign: 'work/n3as-ouafi.png', img: 'work/n3as-nail.jpg', t: 'Bent nail', h: { en: 'This is your back<br>in the ' + sunWord('morn', 'ng') + '.', fr: 'Voilà votre dos<br>le ' + sunWord('mat', 'n') + '.' } },
+      { k: 'pair', items: [
+        ['work/n3as-dahrek.jpg', { en: 'Crooked back?', fr: 'Le dos tordu ?' }, { en: '“It’s not you, it’s the mattress.” The line inside the word bends where the nail does.', fr: '« Ce n’est pas toi, c’est le matelas. » Le trait du mot se plie comme le clou.' }],
+        ['work/n3as-charji.jpg', { en: 'Charge yourself.', fr: 'Recharge-toi.' }, { en: '“One night is enough.” The pillow is on charge, and so is the headline.', fr: '« Une nuit suffit. » L’oreiller est en charge, et le titre aussi.' }]] },
+      { k: 'scene', low: true, img: 'work/n3as-alarm.jpg', t: 'Alarm clock in bed', h: { en: 'Even the alarm overslept.', fr: 'Même le réveil dort encore.' } },
+      { k: 'pair', items: [
+        ['work/n3as-5-minutes.jpg', { en: 'Five more minutes.', fr: 'Encore cinq minutes.' }, { en: '“The alarm is asleep anyway.” The plus sign adds them inside the word.', fr: '« De toute façon, le réveil dort. » Le signe plus les ajoute dans le mot.' }],
+        ['work/n3as-mertah.jpg', { en: 'Comfortable.', fr: 'Bien installé.' }, { en: '“Even the egg didn’t break.” The two dots of the letter are small eggs.', fr: '« Même l’œuf ne s’est pas cassé. » Les deux points de la lettre sont de petits œufs.' }]] },
+      { k: 'letters', img: 'work/n3as-letters.jpg', t: 'Lettering details', h: { en: 'The stretch does the talking.', fr: 'C’est l’étirement qui parle.' }, p: { en: 'Arabic can lengthen the line between two letters. Here that line bends, charges and buys five more minutes.', fr: 'L’arabe peut allonger le trait entre deux lettres. Ici, ce trait se plie, se recharge et gagne cinq minutes.' } },
+      { k: 'night', colors: [['#170A2E', { en: 'Midnight', fr: 'Minuit' }, 1], ['#47228A', { en: 'Deep sleep', fr: 'Sommeil profond' }, 1], ['#8A55DE', { en: 'Pillow', fr: 'Oreiller' }, 1], ['#FFC533', { en: 'Lamp', fr: 'Lampe' }], ['#FBF3E4', { en: 'Sheet', fr: 'Drap' }]],
+        logo: ['work/n3as-logo.svg', 'نعاس', { en: 'Logo: a head on a pillow', fr: 'Logo : une tête posée sur un oreiller' }],
+        type: [['مرتاح', { en: 'Headline: Alexandria SemiBold', fr: 'Titre : Alexandria SemiBold' }], ['حتى البيضة ما تهرسات', { en: 'Second line: Alexandria Light', fr: 'Deuxième ligne : Alexandria Light' }]] },
+      { k: 'end', img: 'work/n3as-night.jpg', t: 'Sleeping egg', h: { en: 'Good night.', fr: 'Bonne nuit.' }, logo: 'work/n3as-ouafi.png' }
+    ],
+    groups: [
+      { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/n3as-dahrek.jpg', 'Crooked back? It’s the mattress'], ['work/n3as-charji.jpg', 'Charge yourself'], ['work/n3as-5-minutes.jpg', 'Five more minutes'], ['work/n3as-mertah.jpg', 'Comfortable']] },
+      { t: { en: 'In the shop', fr: 'En magasin' }, cols: 1, noCount: true, imgs: [['work/n3as-vitrine.jpg', 'Shop window']] }
     ]
   },
   {
@@ -552,14 +590,21 @@ function boardsHTML(p) {
     var k = caseImgs.length; caseImgs.push({ src: A + src, t: t });
     return '<img class="' + (cls || '') + '" data-ci="' + k + '" tabindex="0" role="button" src="' + A + src + '" alt="' + esc(t) + '"' + (first ? '' : ' loading="lazy"') + '>';
   }
-  return '<h1 class="bd-h1">' + esc(p.title) + '</h1><div class="bds">' + p.boards.map(function (b) {
+  function sign(b) { return b.sign ? '<img class="bd-sign" src="' + A + b.sign + '" alt="Ouafi. Beyond the visible">' : ''; }   /* small designer logo, top left */
+  return '<h1 class="bd-h1">' + esc(p.title) + '</h1><div class="bds' + (p.theme ? ' ' + p.theme : '') + '">' + p.boards.map(function (b) {
     if (b.k === 'cover') return '<section class="bd bd-cover"><picture><source media="(max-width:820px)" srcset="' + A + b.small + '">' + pic(b.img, b.t, '', true) + '</picture></section>';
     if (b.k === 'full') return '<section class="bd bd-full">' + pic(b.img, b.t) + '</section>';
-    if (b.k === 'idea') return '<section class="bd bd-idea"><h2>' + tr(b.h) + '</h2><div class="bd-facts">' + b.facts.map(function (f) { return '<div><h3>' + esc(tr(f[0])) + '</h3><p>' + esc(tr(f[1])) + '</p></div>'; }).join('') + '</div></section>';
+    if (b.k === 'idea') return '<section class="bd bd-idea">' + sign(b) + '<h2>' + tr(b.h) + '</h2><div class="bd-facts">' + b.facts.map(function (f) { return '<div><h3>' + esc(tr(f[0])) + '</h3><p>' + esc(tr(f[1])) + '</p></div>'; }).join('') + '</div></section>';
     if (b.k === 'poster') return '<section class="bd bd-poster' + (b.dark ? ' dark' : '') + '">' + pic(b.img, tr(b.h)) + '<div class="bd-txt"><div class="bd-top"><span>' + b.n + '</span><span>' + esc(tr(b.tag)) + '</span></div><div><h2>' + esc(tr(b.h)) + '</h2><p>' + esc(tr(b.p)) + '</p></div></div></section>';
     if (b.k === 'system') return '<section class="bd bd-system"><div class="bd-colors">' + b.colors.map(function (c) { return '<div style="background:' + c[0] + '"' + (c[2] ? ' class="lt"' : '') + '><span>' + esc(tr(c[1])) + '</span><span>' + c[0] + '</span></div>'; }).join('') + '</div><div class="bd-type">' +
       b.type.map(function (t, i) { return '<div><img class="bd-t' + (i + 1) + '" src="' + A + t[0] + '" alt="' + t[2] + '" loading="lazy"><span>' + esc(tr(t[1])) + '</span></div>'; }).join('') +
       '<div class="bd-logo"><span>' + tr(b.logo[1]) + '</span><img src="' + A + b.logo[0] + '" alt="' + b.logo[2] + '" loading="lazy"></div></div></section>';
+    if (b.k === 'scene') return '<section class="bd bd-scene' + (b.low ? ' low' : '') + '">' + pic(b.img, b.t) + sign(b) + '<h2>' + tr(b.h) + '</h2></section>';
+    if (b.k === 'pair') return '<section class="bd bd-pair">' + b.items.map(function (x) { return '<div>' + pic(x[0], tr(x[1])) + '<h2>' + esc(tr(x[1])) + '</h2><p>' + esc(tr(x[2])) + '</p></div>'; }).join('') + '</section>';
+    if (b.k === 'letters') return '<section class="bd bd-letters"><div><h2>' + esc(tr(b.h)) + '</h2><p>' + esc(tr(b.p)) + '</p></div>' + pic(b.img, b.t) + '</section>';
+    if (b.k === 'night') return '<section class="bd bd-night"><div class="bn-colors">' + b.colors.map(function (c) { return '<div style="background:' + c[0] + '"' + (c[2] ? ' class="lt"' : '') + '><span>' + esc(tr(c[1])) + '</span><span>' + c[0] + '</span></div>'; }).join('') + '</div><div class="bn-type"><div><div class="bn-logo" dir="rtl"><img src="' + A + b.logo[0] + '" alt=""><b lang="ar">' + b.logo[1] + '</b></div><span>' + esc(tr(b.logo[2])) + '</span></div>' +
+      b.type.map(function (t, i) { return '<div><div class="bn-t' + (i + 1) + '" dir="rtl" lang="ar">' + t[0] + '</div><span>' + esc(tr(t[1])) + '</span></div>'; }).join('') + '</div></section>';
+    if (b.k === 'end') return '<section class="bd bd-last">' + pic(b.img, b.t) + '<div><h2>' + esc(tr(b.h)) + '</h2><img src="' + A + b.logo + '" alt="Ouafi. Beyond the visible" loading="lazy"></div></section>';
     return '';
   }).join('') + '</div>';
 }
