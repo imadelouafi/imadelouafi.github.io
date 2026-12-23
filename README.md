@@ -29,6 +29,6 @@ add it to `VIDEOS`, then to `MAIN_REEL` and/or a project's `videos`.
 
 ## Publish on GitHub Pages
 Upload everything inside this folder (including `.nojekyll`) to the root of the
-`imadwafi8781214.github.io` repository. GitHub's web upload takes 100 files at a time:
+`imadelouafi.github.io` repository. GitHub's web upload takes 100 files at a time:
 upload in two rounds — first the `assets/video` folder (26 files), then everything else (130 files).
 Reload with `Cmd + Shift + R`.
