@@ -11,7 +11,7 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'nutella', 'dar-albasira', 'sawdaa', 'sarout', 'n3as', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'dar-albasira', 'sawdaa', 'nutella', 'n3as', 'sarout', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
 var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept', 'n3as': 'concept', 'sarout': 'concept', 'nutella': 'concept' };
 
@@ -130,39 +130,6 @@ var PROJECTS = [
     {"k": "nEnd", "logo": "work/nutella-ouafi.png", "c": [{"en": "Nutella posters", "fr": "Affiches Nutella"}, {"en": "Personal concept, not official", "fr": "Concept personnel, non officiel"}]}], 
     "groups": [{"t": {"en": "The eight posters", "fr": "Les huit affiches"}, "cols": 4, "imgs": [["work/nutella-1.jpg", "Good morning"], ["work/nutella-2.jpg", "Over the moon"], ["work/nutella-3.jpg", "Smooth ride"], ["work/nutella-4.jpg", "Dive in"], ["work/nutella-5.jpg", "Hang in there"], ["work/nutella-6.jpg", "Road trip"], ["work/nutella-7.jpg", "Late show"], ["work/nutella-8.jpg", "Special delivery"]]}]},
   {
-    id: 'sarout', cover: 'covers/sarout-car2.jpg', title: 'Sarout',
-    tag: { en: 'Poster campaign · 3D lettering', fr: 'Campagne d’affiches · Lettering 3D' },
-    short: { en: 'Four posters for a driving school, in Darija.', fr: 'Quatre affiches pour une auto-école, en darija.' },
-    intro: { en: 'Sarout (ساروت, “key”) is a poster campaign for a fictional driving school. Each poster takes the fear out of driving with one familiar object: an ice cream, a pack of pills, a lifebuoy and a key.',
-             fr: 'Sarout (ساروت, « clé ») est une campagne d’affiches pour une auto-école fictive. Chaque affiche enlève la peur de conduire avec un objet familier : une glace, une plaquette de comprimés, une bouée et une clé.' },
-    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction, copy and design', fr: 'Direction artistique, rédaction et design' }, year: '2026', deliv: { en: 'Four posters, outdoor mockups', fr: 'Quatre affiches, mockups extérieurs' } },
-    count: { en: '4 posters · 5 mockups', fr: '4 affiches · 5 mockups' },
-    theme: 'night road',
-    boards: [
-      { k: 'shot', cls: 'road', img: 'work/sarout-road.jpg', t: 'Road billboard', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving school posters', fr: 'Affiches pour une auto-école' }, { en: 'Don’t be afraid', fr: 'N’aie pas peur' }, { en: 'Concept project', fr: 'Projet concept' }] },
-      { k: 'idea', h: { en: 'Learn to drive.<br>Leave the fear at home.', fr: 'Apprenez à conduire.<br>Laissez la peur à la maison.' }, facts: [
-        [{ en: 'Brief', fr: 'Le brief' }, { en: 'A concept project for a fictional driving school. Many beginners put it off: they are afraid of the road, or of the code exam.', fr: 'Un projet concept pour une auto-école fictive. Beaucoup de débutants repoussent : ils ont peur de la route, ou de l’examen du code.' }],
-        [{ en: 'Idea', fr: 'L’idée' }, { en: 'One familiar object per poster takes the fear away: an ice cream, a pack of pills, a lifebuoy, a key.', fr: 'Un objet familier par affiche enlève la peur : une glace, une plaquette de comprimés, une bouée, une clé.' }],
-        [{ en: 'Voice', fr: 'Le ton' }, { en: 'Darija, short and friendly, like an instructor who is never in a hurry.', fr: 'La darija, courte et amicale, comme un moniteur qui n’est jamais pressé.' }]] },
-      { k: 'pair', items: [
-        ['work/sarout-7lowa.jpg', { en: 'Driving is sweet.', fr: 'Conduire, c’est doux.' }, { en: '“Just start.” The road is the ice cream and the traffic cone holds it.', fr: '« Commence, c’est tout. » La route est la glace, et le cône de chantier la tient.' }],
-        ['work/sarout-dwa.jpg', { en: 'The cure for the code.', fr: 'Le remède pour le code.' }, { en: '“Take before the exam.” The traffic light is a strip of pills.', fr: '« À prendre avant l’examen. » Le feu est une plaquette de comprimés.' }]] },
-      { k: 'shot', cls: 'sea', img: 'work/sarout-sea.jpg', t: 'Seaside promenade', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving is sweet', fr: 'Conduire, c’est doux' }, { en: 'Beside the ice cream cart', fr: 'À côté du marchand de glaces' }, { en: 'Poster 1 of 4', fr: 'Affiche 1 sur 4' }] },
-      { k: 'shot', cls: 'pharmacy', img: 'work/sarout-pharmacy.jpg', t: 'Beside a pharmacy', sign: 'work/sarout-ouafi.png', cap: [{ en: 'The cure for the code', fr: 'Le remède pour le code' }, { en: 'Beside the pharmacy', fr: 'À côté de la pharmacie' }, { en: 'Poster 2 of 4', fr: 'Affiche 2 sur 4' }] },
-      { k: 'shot', cls: 'key', img: 'work/sarout-key.jpg', t: 'The key is the road', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Get your licence', fr: 'Décroche ton permis' }, { en: 'The key is the road', fr: 'La clé, c’est la route' }, { en: 'Detail, poster 4', fr: 'Détail, affiche 4' }] },
-      { k: 'pair', items: [
-        ['work/sarout-matkhafch.jpg', { en: 'Don’t be afraid.', fr: 'N’aie pas peur.' }, { en: '“The instructor is beside you.” It is written on the lifebuoy that keeps the car up.', fr: '« Le moniteur est à côté de toi. » C’est écrit sur la bouée qui porte la voiture.' }],
-        ['work/sarout-permis.jpg', { en: 'Get your licence.', fr: 'Décroche ton permis.' }, { en: '“And drive up to the Atlas.” The key becomes the mountain road.', fr: '« Et monte dans l’Atlas. » La clé devient la route de montagne.' }]] },
-      { k: 'shot', cls: 'atlas', img: 'work/sarout-atlas.jpg', t: 'Atlas road', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Get your licence', fr: 'Décroche ton permis' }, { en: 'On the Atlas road', fr: 'Sur la route de l’Atlas' }, { en: 'Poster 4 of 4', fr: 'Affiche 4 sur 4' }] },
-      { k: 'letters', img: 'work/sarout-letters.jpg', t: 'Lettering details', h: { en: 'The letters live in the scene.', fr: 'Les lettres vivent dans la scène.' }, p: { en: 'They stand in melted vanilla, take the green of the light, sit on the lifebuoy and catch the snow.', fr: 'Elles baignent dans la vanille fondue, prennent le vert du feu, se posent sur la bouée et accrochent la neige.' } },
-      { k: 'shot', cls: 'parking', img: 'work/sarout-parking.jpg', t: 'Four posters in a car park', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving school posters', fr: 'Affiches pour une auto-école' }, { en: 'Your turn to drive', fr: 'À vous de conduire' }, { en: 'Four posters', fr: 'Quatre affiches' }] }
-    ],
-    groups: [
-      { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/sarout-7lowa.jpg', 'Driving is sweet'], ['work/sarout-dwa.jpg', 'The cure for the code'], ['work/sarout-matkhafch.jpg', 'Don’t be afraid'], ['work/sarout-permis.jpg', 'Get your licence']] },
-      { t: { en: 'In the street', fr: 'Dans la rue' }, cols: 2, noCount: true, imgs: [['work/sarout-sea.jpg', 'Seaside promenade'], ['work/sarout-pharmacy.jpg', 'Beside a pharmacy'], ['work/sarout-road.jpg', 'Road billboard'], ['work/sarout-atlas.jpg', 'Atlas road'], ['work/sarout-parking.jpg', 'Car park']] }
-    ]
-  },
-  {
     id: 'n3as', cover: 'covers/n3as-bed7.jpg', title: 'N3as',
     tag: { en: 'Poster campaign · Lettering', fr: 'Campagne d’affiches · Lettering' },
     short: { en: 'Four posters for a mattress brand, in Darija.', fr: 'Quatre affiches pour une marque de matelas, en darija.' },
@@ -194,6 +161,39 @@ var PROJECTS = [
     groups: [
       { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/n3as-dahrek.jpg', 'Crooked back? It’s the mattress'], ['work/n3as-charji.jpg', 'Charge yourself'], ['work/n3as-5-minutes.jpg', 'Five more minutes'], ['work/n3as-mertah.jpg', 'Comfortable']] },
       { t: { en: 'In the shop', fr: 'En magasin' }, cols: 1, noCount: true, imgs: [['work/n3as-vitrine.jpg', 'Shop window']] }
+    ]
+  },
+  {
+    id: 'sarout', cover: 'covers/sarout-car2.jpg', title: 'Sarout',
+    tag: { en: 'Poster campaign · 3D lettering', fr: 'Campagne d’affiches · Lettering 3D' },
+    short: { en: 'Four posters for a driving school, in Darija.', fr: 'Quatre affiches pour une auto-école, en darija.' },
+    intro: { en: 'Sarout (ساروت, “key”) is a poster campaign for a fictional driving school. Each poster takes the fear out of driving with one familiar object: an ice cream, a pack of pills, a lifebuoy and a key.',
+             fr: 'Sarout (ساروت, « clé ») est une campagne d’affiches pour une auto-école fictive. Chaque affiche enlève la peur de conduire avec un objet familier : une glace, une plaquette de comprimés, une bouée et une clé.' },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction, copy and design', fr: 'Direction artistique, rédaction et design' }, year: '2026', deliv: { en: 'Four posters, outdoor mockups', fr: 'Quatre affiches, mockups extérieurs' } },
+    count: { en: '4 posters · 5 mockups', fr: '4 affiches · 5 mockups' },
+    theme: 'night road',
+    boards: [
+      { k: 'shot', cls: 'road', img: 'work/sarout-road.jpg', t: 'Road billboard', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving school posters', fr: 'Affiches pour une auto-école' }, { en: 'Don’t be afraid', fr: 'N’aie pas peur' }, { en: 'Concept project', fr: 'Projet concept' }] },
+      { k: 'idea', h: { en: 'Learn to drive.<br>Leave the fear at home.', fr: 'Apprenez à conduire.<br>Laissez la peur à la maison.' }, facts: [
+        [{ en: 'Brief', fr: 'Le brief' }, { en: 'A concept project for a fictional driving school. Many beginners put it off: they are afraid of the road, or of the code exam.', fr: 'Un projet concept pour une auto-école fictive. Beaucoup de débutants repoussent : ils ont peur de la route, ou de l’examen du code.' }],
+        [{ en: 'Idea', fr: 'L’idée' }, { en: 'One familiar object per poster takes the fear away: an ice cream, a pack of pills, a lifebuoy, a key.', fr: 'Un objet familier par affiche enlève la peur : une glace, une plaquette de comprimés, une bouée, une clé.' }],
+        [{ en: 'Voice', fr: 'Le ton' }, { en: 'Darija, short and friendly, like an instructor who is never in a hurry.', fr: 'La darija, courte et amicale, comme un moniteur qui n’est jamais pressé.' }]] },
+      { k: 'pair', items: [
+        ['work/sarout-7lowa.jpg', { en: 'Driving is sweet.', fr: 'Conduire, c’est doux.' }, { en: '“Just start.” The road is the ice cream and the traffic cone holds it.', fr: '« Commence, c’est tout. » La route est la glace, et le cône de chantier la tient.' }],
+        ['work/sarout-dwa.jpg', { en: 'The cure for the code.', fr: 'Le remède pour le code.' }, { en: '“Take before the exam.” The traffic light is a strip of pills.', fr: '« À prendre avant l’examen. » Le feu est une plaquette de comprimés.' }]] },
+      { k: 'shot', cls: 'sea', img: 'work/sarout-sea.jpg', t: 'Seaside promenade', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving is sweet', fr: 'Conduire, c’est doux' }, { en: 'Beside the ice cream cart', fr: 'À côté du marchand de glaces' }, { en: 'Poster 1 of 4', fr: 'Affiche 1 sur 4' }] },
+      { k: 'shot', cls: 'pharmacy', img: 'work/sarout-pharmacy.jpg', t: 'Beside a pharmacy', sign: 'work/sarout-ouafi.png', cap: [{ en: 'The cure for the code', fr: 'Le remède pour le code' }, { en: 'Beside the pharmacy', fr: 'À côté de la pharmacie' }, { en: 'Poster 2 of 4', fr: 'Affiche 2 sur 4' }] },
+      { k: 'shot', cls: 'key', img: 'work/sarout-key.jpg', t: 'The key is the road', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Get your licence', fr: 'Décroche ton permis' }, { en: 'The key is the road', fr: 'La clé, c’est la route' }, { en: 'Detail, poster 4', fr: 'Détail, affiche 4' }] },
+      { k: 'pair', items: [
+        ['work/sarout-matkhafch.jpg', { en: 'Don’t be afraid.', fr: 'N’aie pas peur.' }, { en: '“The instructor is beside you.” It is written on the lifebuoy that keeps the car up.', fr: '« Le moniteur est à côté de toi. » C’est écrit sur la bouée qui porte la voiture.' }],
+        ['work/sarout-permis.jpg', { en: 'Get your licence.', fr: 'Décroche ton permis.' }, { en: '“And drive up to the Atlas.” The key becomes the mountain road.', fr: '« Et monte dans l’Atlas. » La clé devient la route de montagne.' }]] },
+      { k: 'shot', cls: 'atlas', img: 'work/sarout-atlas.jpg', t: 'Atlas road', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Get your licence', fr: 'Décroche ton permis' }, { en: 'On the Atlas road', fr: 'Sur la route de l’Atlas' }, { en: 'Poster 4 of 4', fr: 'Affiche 4 sur 4' }] },
+      { k: 'letters', img: 'work/sarout-letters.jpg', t: 'Lettering details', h: { en: 'The letters live in the scene.', fr: 'Les lettres vivent dans la scène.' }, p: { en: 'They stand in melted vanilla, take the green of the light, sit on the lifebuoy and catch the snow.', fr: 'Elles baignent dans la vanille fondue, prennent le vert du feu, se posent sur la bouée et accrochent la neige.' } },
+      { k: 'shot', cls: 'parking', img: 'work/sarout-parking.jpg', t: 'Four posters in a car park', sign: 'work/sarout-ouafi.png', cap: [{ en: 'Driving school posters', fr: 'Affiches pour une auto-école' }, { en: 'Your turn to drive', fr: 'À vous de conduire' }, { en: 'Four posters', fr: 'Quatre affiches' }] }
+    ],
+    groups: [
+      { t: { en: 'The four posters', fr: 'Les quatre affiches' }, cols: 2, imgs: [['work/sarout-7lowa.jpg', 'Driving is sweet'], ['work/sarout-dwa.jpg', 'The cure for the code'], ['work/sarout-matkhafch.jpg', 'Don’t be afraid'], ['work/sarout-permis.jpg', 'Get your licence']] },
+      { t: { en: 'In the street', fr: 'Dans la rue' }, cols: 2, noCount: true, imgs: [['work/sarout-sea.jpg', 'Seaside promenade'], ['work/sarout-pharmacy.jpg', 'Beside a pharmacy'], ['work/sarout-road.jpg', 'Road billboard'], ['work/sarout-atlas.jpg', 'Atlas road'], ['work/sarout-parking.jpg', 'Car park']] }
     ]
   },
   {
