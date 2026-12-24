@@ -329,7 +329,6 @@ var VIDEOS = {
   'n3as-motion': { k: 'concept', t: 'N3as · Five more minutes', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
   'nutella-motion': { k: 'concept', t: 'Nutella · Good morning', d: 'Not official · 8 s · 4:5', r: '4/5', s: 't' },
   'sarout-motion': { k: 'concept', t: 'Sarout · Don’t be afraid', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
-  'showreel-2026': { t: 'Showreel 2026', d: 'Motion & video · 41 s · 16:9', r: '16/9', s: 'f' },
   'botola-pro': { k: 'concept', t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
   'reel-stormy': { k: 'personal', t: 'Stormy · “It’s true”', d: 'Kelma Podcast · reel 9:16', r: '9/16', s: 's' },
   'reel-business-talk': { k: 'personal', t: 'Business+ Talk #60', d: 'Podcast reel · 9:16', r: '9/16', s: 't' },
@@ -390,8 +389,7 @@ var BEFORE_AFTER = [
     ]
   }
 ];
-/* Motion section: one film on top, then groups shown as scrollable rows */
-var MOTION_TOP = 'showreel-2026';
+/* Motion section: groups shown as scrollable rows */
 var MOTION_GROUPS = [
   { t: { en: 'Posters in motion', fr: 'Affiches animées' }, s: { en: 'My own posters, moving, with sound made for each one.', fr: 'Mes propres affiches, animées, avec un son créé pour chacune.' },
     items: ['dar-albasira-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion'] },
@@ -430,7 +428,7 @@ var I18N = {
     'nav.work': 'Projets', 'nav.posters': 'Affiches', 'nav.motion': 'Motion', 'nav.identity': 'Identité', 'nav.about': 'À propos', 'nav.contact': 'Contact',
     'hero.available': 'Disponible en freelance &amp; CDI', 'hero.role': 'Graphiste &amp; Monteur vidéo',
     'hero.lead': 'Designer créatif spécialisé en identité visuelle, branding, contenu digital et motion design — je transforme les idées en visuels qui arrêtent le regard.',
-    'hero.intern': 'Stagiaire designer @ <b>Al Akhawayn University</b>', 'hero.cta1': 'Voir mon travail', 'hero.cta2': 'Discutons', 'hero.cta3': '▶ Voir le showreel', 'hero.badge': 'Designer · Monteur',
+    'hero.intern': 'Stagiaire designer @ <b>Al Akhawayn University</b>', 'hero.cta1': 'Voir mon travail', 'hero.cta2': 'Discutons', 'hero.badge': 'Designer · Monteur',
     'f.based': 'Basé à', 'f.intern': 'Stage', 'f.langs': 'Langues', 'f.langsv': 'Arabe, anglais, français, allemand', 'f.tools': 'Outils',
     'clients.title': 'Marques &amp; institutions pour lesquelles j’ai travaillé',
     'st.projects': 'Projets présentés', 'st.posters': 'Affiches réalisées', 'st.videos': 'Vidéos &amp; motion', 'st.logos': 'Identités de marque',
@@ -598,7 +596,6 @@ function clipHTML(key, size) {
 }
 function ratio(r) { var a = r.split('/'); return (+a[0] / +a[1]).toFixed(4); }
 function renderReel() {
-  $('reel').innerHTML = clipHTML(MOTION_TOP, 'f');
   $('mgroups').innerHTML = MOTION_GROUPS.map(function (g, gi) {
     return '<div class="m-group" data-rv><div class="m-head"><h3>' + esc(tr(g.t)) + '</h3><p>' + esc(tr(g.s)) + '</p>' +
       '<div class="m-nav"><button type="button" class="m-arrow" data-g="' + gi + '" data-d="-1" aria-label="Previous">←</button><button type="button" class="m-arrow" data-g="' + gi + '" data-d="1" aria-label="Next">→</button></div></div>' +

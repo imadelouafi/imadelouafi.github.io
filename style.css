@@ -469,7 +469,6 @@ h2{font:700 clamp(40px,6vw,72px)/1 var(--display);letter-spacing:-.04em;margin:0
 .clip figcaption .kind{margin:0 8px 0 0}
 
 /* motion groups */
-#reel{margin-bottom:clamp(56px,7vw,96px)}
 .m-group{margin-top:clamp(56px,7vw,96px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
 #mgroups .m-group:first-child{margin-top:0}
 .m-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:end;margin-bottom:26px}
