@@ -325,7 +325,7 @@ var POSTERS = [
 /* ---------- Videos ----------  r = ratio, s = size on the main page */
 var VIDEOS = {
   'n3as-motion': { k: 'concept', t: 'N3as · Five more minutes', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
-  'nutella-motion': { k: 'concept', t: 'Nutella · Good morning', d: 'Personal concept, not official · 8 s · 4:5', r: '4/5', s: 't' },
+  'nutella-motion': { k: 'concept', t: 'Nutella · Good morning', d: 'Not official · 8 s · 4:5', r: '4/5', s: 't' },
   'sarout-motion': { k: 'concept', t: 'Sarout · Don’t be afraid', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
   'showreel-2026': { t: 'Showreel 2026', d: 'Motion & video · 41 s · 16:9', r: '16/9', s: 'f' },
   'botola-pro': { k: 'concept', t: 'Botola Pro 2026–27 · Season film', d: 'Concept · unofficial · 16:9', r: '16/9', s: 'f' },
@@ -391,6 +391,8 @@ var BEFORE_AFTER = [
 /* Motion section: one film on top, then groups shown as scrollable rows */
 var MOTION_TOP = 'showreel-2026';
 var MOTION_GROUPS = [
+  { t: { en: 'Posters in motion', fr: 'Affiches animées' }, s: { en: 'My own posters, moving, with sound made for each one.', fr: 'Mes propres affiches, animées, avec un son créé pour chacune.' },
+    items: ['sarout-motion', 'nutella-motion', 'n3as-motion'] },
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
     items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
@@ -398,7 +400,7 @@ var MOTION_GROUPS = [
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['sarout-motion', 'nutella-motion', 'n3as-motion', 'botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
