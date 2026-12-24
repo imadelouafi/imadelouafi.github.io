@@ -757,6 +757,7 @@ h2{font:700 clamp(40px,6vw,72px)/1 var(--display);letter-spacing:-.04em;margin:0
 }
 
 /* a poster in motion: 4:5 video beside its text, plays on click */
+.bd-motion{background:#7A1E02;color:#FFF1DC}
 .bd-motion .screen{border-radius:0;height:100%;width:100%}
 .bd-motion .screen img{height:100%;width:100%}
 .nut .bd.bd-motion{background:#A80F1F;color:#FFF1DC;aspect-ratio:16/9}.nut .bd-motion h2{font-size:calc(92*var(--u))}.nut .bd-motion .bd-txt p{color:#FFE3C4;font-size:max(15px,36*var(--u));max-width:23em}

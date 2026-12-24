@@ -61,7 +61,7 @@ var PROJECTS = [
     short: { en: 'Four posters for an eye clinic, in Darija.', fr: 'Quatre affiches pour une clinique des yeux, en darija.' },
     intro: { en: 'Dar Al Basira (دار البصيرة) is a poster campaign for a fictional eye clinic. Each poster gives the message to one object: glasses that sharpen a blurred headline, a thread that becomes part of the word, a pair of glasses standing up as an hourglass, and a sun that turns calm behind the lenses.',
              fr: 'Dar Al Basira (دار البصيرة) est une campagne d’affiches pour une clinique des yeux fictive. Chaque affiche confie le message à un objet : des lunettes qui rendent net un titre flou, un fil qui devient une partie du mot, une paire de lunettes debout comme un sablier, et un soleil qui s’adoucit derrière les verres.' },
-    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction and design', fr: 'Direction artistique et design' }, year: '2026', deliv: { en: 'Four posters, bus shelter format', fr: 'Quatre affiches, format abribus' } },
+    meta: { client: { en: 'Concept, not commissioned', fr: 'Concept, non commandé' }, role: { en: 'Art direction and design', fr: 'Direction artistique et design' }, year: '2026', deliv: { en: 'Four posters, bus shelter format, motion', fr: 'Quatre affiches, format abribus, motion' } },
     count: { en: '4 posters · 2 mockups', fr: '4 affiches · 2 mockups' },
     /* page laid out as one continuous presentation (see boardsHTML) */
     boards: [
@@ -72,6 +72,7 @@ var PROJECTS = [
         [{ en: 'The idea', fr: 'L’idée' }, { en: 'One everyday object per poster. Glasses, a needle, an hourglass, the sun. Each one shows the message.', fr: 'Un objet du quotidien par affiche. Des lunettes, une aiguille, un sablier, le soleil. Chacun montre le message.' }],
         [{ en: 'The voice', fr: 'Le ton' }, { en: 'Darija, the way people actually speak. Short enough to read while walking past.', fr: 'La darija, comme les gens la parlent. Assez courte pour être lue en passant.' }]] },
       { k: 'poster', img: 'work/dar-albasira-mdebbeba.jpg', n: '1 / 4', tag: { en: 'Eye test', fr: 'Examen de la vue' }, h: { en: 'World looking blurry?', fr: 'Le monde est flou ?' }, p: { en: 'The headline is out of focus. Look through the glasses and the answer turns sharp: “now it’s clear”.', fr: 'Le titre est flou. À travers les lunettes, la réponse devient nette : « maintenant, c’est clair ».' } },
+      { k: 'motion', v: 'dar-albasira-motion', h: { en: 'The video starts out of focus.', fr: 'La vidéo commence floue.' }, p: { en: 'The camera cannot focus. Only the glasses make the headline sharp, and the sound clears with it.', fr: 'La caméra n’arrive pas à faire le point. Seules les lunettes rendent le titre net, et le son s’éclaircit avec lui.' } },
       { k: 'poster', dark: true, img: 'work/dar-albasira-khit.jpg', n: '2 / 4', tag: { en: 'Reading glasses', fr: 'Lunettes de lecture' }, h: { en: 'In on the first try.', fr: 'Du premier coup.' }, p: { en: 'Threading a needle is where many people first notice their close-up vision slipping. The thread also stretches the word.', fr: 'C’est en enfilant une aiguille que beaucoup remarquent que leur vue de près baisse. Le fil étire aussi le mot.' } },
       { k: 'poster', img: 'work/dar-albasira-10-minutes.jpg', n: '3 / 4', tag: { en: 'Eye test', fr: 'Examen de la vue' }, h: { en: '10 minutes.', fr: '10 minutes.' }, p: { en: 'A pair of glasses standing up becomes an hourglass. That is all the time an eye test takes.', fr: 'Une paire de lunettes debout devient un sablier. C’est tout le temps que prend l’examen.' } },
       { k: 'poster', dark: true, img: 'work/dar-albasira-chems.jpg', n: '4 / 4', tag: { en: 'Sunglasses', fr: 'Lunettes de soleil' }, h: { en: 'The sun, on your terms.', fr: 'Le soleil, à vos conditions.' }, p: { en: 'Bright outside the frame, calm behind the lenses. The product benefit is visible without a word.', fr: 'Éblouissant hors du cadre, doux derrière les verres. Le bénéfice se voit sans un mot.' } },
@@ -324,6 +325,7 @@ var POSTERS = [
 
 /* ---------- Videos ----------  r = ratio, s = size on the main page */
 var VIDEOS = {
+  'dar-albasira-motion': { k: 'concept', t: 'Dar Al Basira · Now it’s clear', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
   'n3as-motion': { k: 'concept', t: 'N3as · Five more minutes', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
   'nutella-motion': { k: 'concept', t: 'Nutella · Good morning', d: 'Not official · 8 s · 4:5', r: '4/5', s: 't' },
   'sarout-motion': { k: 'concept', t: 'Sarout · Don’t be afraid', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
@@ -392,7 +394,7 @@ var BEFORE_AFTER = [
 var MOTION_TOP = 'showreel-2026';
 var MOTION_GROUPS = [
   { t: { en: 'Posters in motion', fr: 'Affiches animées' }, s: { en: 'My own posters, moving, with sound made for each one.', fr: 'Mes propres affiches, animées, avec un son créé pour chacune.' },
-    items: ['sarout-motion', 'nutella-motion', 'n3as-motion'] },
+    items: ['dar-albasira-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion'] },
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
     items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
@@ -400,7 +402,7 @@ var MOTION_GROUPS = [
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['sarout-motion', 'nutella-motion', 'n3as-motion', 'botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['dar-albasira-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion', 'botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
