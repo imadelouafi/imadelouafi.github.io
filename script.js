@@ -11,9 +11,9 @@ var CLIENTS = ['Al Akhawayn University', 'Hina Sushi', 'Les Montagnes', 'AFC', '
    imgs: list of [file, caption]   videos: keys of VIDEOS
 */
 /* projects shown on the main page (the others stay reachable: logos, next-project links) */
-var HOME = ['al-akhawayn', 'dar-albasira', 'sawdaa', 'nutella', 'n3as', 'sarout', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
+var HOME = ['al-akhawayn', 'dar-albasira', 'sas', 'sawdaa', 'nutella', 'n3as', 'sarout', 'berbere', 'hina-sushi', 'afc', 'les-montagnes', 'fast-go'];
 /* kind of work, shown as a label: client | concept | personal (leave out when not sure) */
-var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept', 'n3as': 'concept', 'sarout': 'concept', 'nutella': 'concept' };
+var KIND = { 'al-akhawayn': 'client', 'hina-sushi': 'client', 'afc': 'client', 'les-montagnes': 'client', 'neostreet': 'personal', 'berbere': 'concept', 'gaming-school': 'concept', 'sawdaa': 'concept', 'dar-albasira': 'concept', 'n3as': 'concept', 'sarout': 'concept', 'nutella': 'concept', 'sas': 'concept' };
 
 /* a yellow word whose "i" has a small rising sun for a dot (N3as) */
 function sunWord(a, b) {
@@ -88,6 +88,28 @@ var PROJECTS = [
       { t: { en: 'Details and system', fr: 'Détails et système' }, cols: 1, noCount: true, imgs: [['work/dar-albasira-details.jpg', 'Details'], ['work/dar-albasira-system.jpg', 'Colours, type and logo']] }
     ]
   },
+  {"id": "sas", "cover": "covers/sas.jpg", "title": "SAS", "tag": {"en": "Poster series", "fr": "Série d’affiches"}, "short": {"en": "Five posters for a construction company, from the foundation to the key.", "fr": "Cinq affiches pour une entreprise de construction, de la fondation à la clé."}, "intro": {"en": "A personal project for an invented construction company: five posters and a film, from the foundation to the key.", "fr": "Un projet personnel pour une entreprise de construction inventée : cinq affiches et un film, de la fondation à la clé."}, "meta": {"client": {"en": "Personal project, invented brand", "fr": "Projet personnel, marque inventée"}, "role": {"en": "Art direction, copy and design", "fr": "Direction artistique, rédaction et design"}, "year": "2026", "deliv": {"en": "Five posters, motion", "fr": "Cinq affiches, motion"}}, "count": {"en": "5 posters + video", "fr": "5 affiches + vidéo"}, "theme": "nut sas",
+    "boards": [
+    {"k": "sCover", "img": "work/sas-cover.jpg", "logo": "work/sas-ouafi.png", "c": [{"en": "Five posters and a film", "fr": "Cinq affiches et un film"}, {"en": "Art direction and design", "fr": "Direction artistique et design"}, {"en": "Personal project, invented brand", "fr": "Projet personnel, marque inventée"}]},
+    {"k": "idea", "h": {"en": "From the foundation<br>to the key.", "fr": "De la fondation<br>à la clé."}, "facts": [[{"en": "Brief", "fr": "Le brief"}, {"en": "A personal project for an invented construction company, from the first stone to the day of the key.", "fr": "Un projet personnel pour une entreprise de construction inventée, de la première pierre au jour des clés."}], [{"en": "Idea", "fr": "L’idée"}, {"en": "Five stages of a house, five orange objects. Each object carries its own title.", "fr": "Cinq étapes d’une maison, cinq objets orange. Chaque objet porte son titre."}], [{"en": "Look", "fr": "Le style"}, {"en": "One orange, an open sky, concrete, and one small person who gives the scale.", "fr": "Un orange, un ciel ouvert, du béton, et une petite personne qui donne l’échelle."}]]},
+    {"k": "full", "img": "work/sas-wall.jpg", "t": "SAS"},
+    {"k": "nOne", "r": 0, "n": 1, "img": "work/sas-1.jpg", "t": "الساس هو كلشي", "h": {"en": "The foundation<br>is everything.", "fr": "La fondation,<br>c’est tout."}, "p": {"en": "Sas means foundation in Darija. The stroke that joins the letters carries the house.", "fr": "Sas veut dire fondation en darija. Le trait qui relie les lettres porte la maison."}, "el": [["work/sas-1-a.jpg", {"en": "He checks it first", "fr": "Il vérifie d’abord"}], ["work/sas-1-b.jpg", {"en": "The lights are already on", "fr": "Les lumières sont déjà allumées"}]]},
+    {"k": "full", "img": "work/sas-1-full.jpg", "t": "الساس هو كلشي"},
+    {"k": "nOne", "r": 1, "n": 2, "img": "work/sas-2.jpg", "t": "قيس مرتين، بني مرة", "h": {"en": "Measure twice,<br>build once.", "fr": "Mesurer deux fois,<br>bâtir une fois."}, "p": {"en": "A mistake is easy on paper and expensive in a wall. So the ruler became the wall.", "fr": "Une erreur est facile sur le papier et chère dans un mur. Alors la règle est devenue le mur."}, "el": [["work/sas-2-a.jpg", {"en": "One man holds the frame", "fr": "Un homme tient le cadre"}], ["work/sas-2-b.jpg", {"en": "The title is part of the scale", "fr": "Le titre fait partie de la règle"}]]},
+    {"k": "full", "img": "work/sas-2-full.jpg", "t": "قيس مرتين، بني مرة"},
+    {"k": "nOne", "r": 0, "n": 3, "img": "work/sas-3.jpg", "t": "كل حاجة فبلاصتها", "h": {"en": "Everything<br>in its place.", "fr": "Chaque chose<br>à sa place."}, "p": {"en": "The beam comes down with the promise written on it. One rope is enough to guide it.", "fr": "La poutre descend avec la promesse écrite dessus. Une corde suffit pour la guider."}, "el": [["work/sas-3-a.jpg", {"en": "Hung on two cables", "fr": "Suspendue à deux câbles"}], ["work/sas-3-b.jpg", {"en": "A steady hand on the ground", "fr": "Une main sûre au sol"}]]},
+    {"k": "full", "img": "work/sas-3-full.jpg", "t": "كل حاجة فبلاصتها"},
+    {"k": "nOne", "r": 1, "n": 4, "img": "work/sas-4.jpg", "t": "درجة بدرجة", "h": {"en": "Step by step.", "fr": "Étape par étape."}, "p": {"en": "You see every stage with your own eyes before the next one starts. The house waits at the top.", "fr": "Vous voyez chaque étape de vos yeux avant la suivante. La maison attend en haut."}, "el": [["work/sas-4-a.jpg", {"en": "The house, last step", "fr": "La maison, dernière marche"}], ["work/sas-4-b.jpg", {"en": "No stage is skipped", "fr": "Aucune étape n’est sautée"}]]},
+    {"k": "full", "img": "work/sas-4-full.jpg", "t": "درجة بدرجة"},
+    {"k": "nOne", "r": 0, "n": 5, "img": "work/sas-5.jpg", "t": "ها دارك", "h": {"en": "Here is<br>your home.", "fr": "Voici<br>votre maison."}, "p": {"en": "The day we agreed on is the day you get the key. The keyhole is already in the word.", "fr": "Le jour convenu est le jour des clés. La serrure est déjà dans le mot."}, "el": [["work/sas-5-a.jpg", {"en": "The first letter is the lock", "fr": "La première lettre est la serrure"}], ["work/sas-5-b.jpg", {"en": "Somebody left the lights on", "fr": "Quelqu’un a laissé la lumière"}]]},
+    {"k": "full", "img": "work/sas-5-full.jpg", "t": "ها دارك"},
+    {"k": "nGrid", "cls": "g2 first", "h": {"en": "Every title<br>has a job.", "fr": "Chaque titre<br>a un rôle."}, "p": {"en": "It is a foundation, a scale, a beam, a step and a lock. The words and the object are built as one thing.", "fr": "Une fondation, une règle, une poutre, une marche et une serrure. Les mots et l’objet ne font qu’un."}, "imgs": ["work/sas-title-1.jpg", "work/sas-title-2.jpg", "work/sas-title-3.jpg", "work/sas-title-4.jpg", "work/sas-title-5.jpg"]},
+    {"k": "nSteps", "h": {"en": "An empty beam,<br>then the promise.", "fr": "Une poutre vide,<br>puis la promesse."}, "p": {"en": "The scene is prepared with a clean face for the words. The letters are then raised on it, in the same light and perspective.", "fr": "La scène est préparée avec une face libre pour les mots. Les lettres y sont ensuite posées en relief, dans la même lumière et la même perspective."}, "imgs": ["work/sas-3-empty.jpg", "work/sas-3.jpg"]},
+    {"k": "motion", "v": "sas-motion", "dur": {"en": "12 s, with sound", "fr": "12 s, avec le son"}, "h": {"en": "Without the foundation, the house leans.", "fr": "Sans fondation, la maison penche."}, "p": {"en": "The orange stroke comes in, the house lands straight, and everything gathers into the signature.", "fr": "Le trait orange arrive, la maison se pose droite, et tout se rassemble dans la signature."}},
+    {"k": "sDay", "h": {"en": "One day,<br>five posters.", "fr": "Un jour,<br>cinq affiches."}, "p": {"en": "The light starts at dawn with the foundation and ends at sunset, when the family gets home.", "fr": "La lumière commence à l’aube avec la fondation et finit au coucher du soleil, quand la famille rentre."}, "items": [["work/sas-1.jpg", {"en": "Foundation", "fr": "Fondation"}], ["work/sas-2.jpg", {"en": "Measure", "fr": "Mesure"}], ["work/sas-3.jpg", {"en": "Build", "fr": "Construction"}], ["work/sas-4.jpg", {"en": "Stages", "fr": "Étapes"}], ["work/sas-5.jpg", {"en": "Key", "fr": "Clé"}]]},
+    {"k": "full", "img": "work/sas-panel.jpg", "t": "ها دارك"},
+    {"k": "nEnd", "logo": "work/sas-ouafi-w.png", "c": [{"en": "SAS, five posters and a film", "fr": "SAS, cinq affiches et un film"}, {"en": "Personal project, invented brand. Scenes made with AI, composed in Photoshop.", "fr": "Projet personnel, marque inventée. Scènes créées avec l’IA, composées dans Photoshop."}]}],
+    "groups": [{"t": {"en": "The five posters", "fr": "Les cinq affiches"}, "cols": 5, "imgs": [["work/sas-1.jpg", "الساس هو كلشي"], ["work/sas-2.jpg", "قيس مرتين، بني مرة"], ["work/sas-3.jpg", "كل حاجة فبلاصتها"], ["work/sas-4.jpg", "درجة بدرجة"], ["work/sas-5.jpg", "ها دارك"]]}]},
   {
     id: 'sawdaa', cover: 'covers/sawdaa.jpg', title: 'Sawdaa',
     tag: { en: 'Branding · Packaging', fr: 'Branding · Packaging' },
@@ -326,6 +348,7 @@ var POSTERS = [
 /* ---------- Videos ----------  r = ratio, s = size on the main page */
 var VIDEOS = {
   'dar-albasira-motion': { k: 'concept', t: 'Dar Al Basira · Now it’s clear', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
+  'sas-motion': { k: 'concept', t: 'SAS · The foundation is everything', d: 'Poster in motion · 12 s · 4:5', r: '4/5', s: 't' },
   'n3as-motion': { k: 'concept', t: 'N3as · Five more minutes', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
   'nutella-motion': { k: 'concept', t: 'Nutella · Good morning', d: 'Not official · 8 s · 4:5', r: '4/5', s: 't' },
   'sarout-motion': { k: 'concept', t: 'Sarout · Don’t be afraid', d: 'Poster in motion · 8 s · 4:5', r: '4/5', s: 't' },
@@ -392,7 +415,7 @@ var BEFORE_AFTER = [
 /* Motion section: groups shown as scrollable rows */
 var MOTION_GROUPS = [
   { t: { en: 'Posters in motion', fr: 'Affiches animées' }, s: { en: 'My own posters, moving, with sound made for each one.', fr: 'Mes propres affiches, animées, avec un son créé pour chacune.' },
-    items: ['dar-albasira-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion'] },
+    items: ['dar-albasira-motion', 'sas-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion'] },
   { t: { en: 'Podcast reels', fr: 'Reels podcast' }, s: { en: 'Interviews cut into short reels: motion on every word.', fr: 'Des interviews montées en reels courts : du motion sur chaque mot.' },
     items: ['reel-business-talk', 'reel-dizzy-doc', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow'] },
   { t: { en: 'Ads & concepts', fr: 'Pubs & concepts' }, s: { en: 'Brand films and ads, made as concepts.', fr: 'Films de marque et pubs, réalisés en concept.' },
@@ -400,7 +423,7 @@ var MOTION_GROUPS = [
   { t: { en: 'Client work', fr: 'Travail client' }, s: { en: 'Campaign motion and social videos delivered to clients.', fr: 'Motion de campagne et vidéos social livrées aux clients.' },
     items: ['aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-02', 'montagnes-01', 'montagnes-03'] }
 ];
-var MAIN_REEL = ['dar-albasira-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion', 'botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
+var MAIN_REEL = ['dar-albasira-motion', 'sas-motion', 'sarout-motion', 'nutella-motion', 'n3as-motion', 'botola-pro', 'reel-business-talk', 'youcan-ad', 'inwi-5g', 'reel-dizzy-doc', 'aicha-collage-ad', 'reel-stormy', 'inkonnu-music', 'reel-pauseflow', 'aui-open-doors-landscape', 'aui-open-doors-story', 'aui-morocco-canada', 'montagnes-02', 'aui-open-doors-portrait', 'aui-throne-day', 'aui-throne-day-2', 'montagnes-01', 'montagnes-03'];
 
 var LOGOS = [
   { f: 'hina-sushi.png', go: 'hina-sushi', t: 'Hina Sushi', k: { en: 'Restaurant', fr: 'Restaurant' }, c: '#000000' },
@@ -669,7 +692,7 @@ function boardsHTML(p) {
       b.type.map(function (t, i) { return '<div><img class="bd-t' + (i + 1) + '" src="' + A + t[0] + '" alt="' + t[2] + '" loading="lazy"><span>' + esc(tr(t[1])) + '</span></div>'; }).join('') +
       '<div class="bd-logo"><span>' + tr(b.logo[1]) + '</span><img src="' + A + b.logo[0] + '" alt="' + b.logo[2] + '" loading="lazy"></div></div></section>';
     if (b.k === 'motion') return '<section class="bd bd-poster bd-motion"><div class="screen" tabindex="0" role="button" aria-label="Play ' + esc(VIDEOS[b.v].t) + '" data-src="' + A + 'video/' + b.v + '.mp4"><img src="' + A + 'video/' + b.v + '.jpg" alt="' + esc(VIDEOS[b.v].t) + '" loading="lazy"><span class="play"></span></div>' +
-      '<div class="bd-txt"><div class="bd-top"><span>Motion</span><span>' + esc(tr({ en: '8 s, with sound', fr: '8 s, avec le son' })) + '</span></div><div><h2>' + esc(tr(b.h)) + '</h2><p>' + esc(tr(b.p)) + '</p></div></div></section>';
+      '<div class="bd-txt"><div class="bd-top"><span>Motion</span><span>' + esc(tr(b.dur || { en: '8 s, with sound', fr: '8 s, avec le son' })) + '</span></div><div><h2>' + esc(tr(b.h)) + '</h2><p>' + esc(tr(b.p)) + '</p></div></div></section>';
     if (b.k === 'scene') return '<section class="bd bd-scene' + (b.low ? ' low' : '') + '">' + pic(b.img, b.t) + sign(b) + '<h2>' + tr(b.h) + '</h2></section>';
     if (b.k === 'shot') return '<section class="bd bd-shot ' + b.cls + '">' + pic(b.img, b.t, '', b === p.boards[0]) + sign(b) + '<div class="bd-cap">' + b.cap.map(function (c) { return '<span>' + esc(tr(c)) + '</span>'; }).join('') + '</div></section>';
     if (b.k === 'pair') return '<section class="bd bd-pair">' + b.items.map(function (x) { return '<div>' + pic(x[0], tr(x[1])) + '<h2>' + esc(tr(x[1])) + '</h2><p>' + esc(tr(x[2])) + '</p></div>'; }).join('') + '</section>';
@@ -680,9 +703,11 @@ function boardsHTML(p) {
     function hd() { return '<div class="n-h"><h2>' + tr(b.h) + '</h2><p>' + esc(tr(b.p)) + '</p></div>'; }
     function cap(c) { return '<div class="bd-cap">' + c.map(function (x) { return '<span>' + esc(tr(x)) + '</span>'; }).join('') + '</div>'; }
     if (b.k === 'nCover') return '<section class="bd n-cover"><img class="n-ou" src="' + A + b.logo + '" alt="Ouafi. Beyond the visible"><img class="n-w" src="' + A + b.word + '" alt="nutella">' + b.c.map(function (x, i) { return '<span class="c' + i + '">' + esc(tr(x)) + '</span>'; }).join('') + '</section>';
+    if (b.k === 'sCover') return '<section class="bd s-cover">' + pic(b.img, 'SAS', '', true) + '<img class="s-ou" src="' + A + b.logo + '" alt="Ouafi. Beyond the visible"><div class="s-c">' + b.c.map(function (x, i) { return '<span class="c' + i + '">' + esc(tr(x)) + '</span>'; }).join('') + '</div></section>';
+    if (b.k === 'sDay') return '<section class="bd s-day">' + hd() + '<div class="s-d">' + b.items.map(function (x) { return '<div>' + pic(x[0], tr(x[1])) + '<p>' + esc(tr(x[1])) + '</p></div>'; }).join('') + '</div></section>';
     if (b.k === 'nThree') return '<section class="bd n-three">' + b.imgs.map(function (x) { return pic(x, 'Poster', '', true); }).join('') + '</section>';
     if (b.k === 'nBecome') return '<section class="bd n-become">' + hd() + '<div class="n-row">' + b.items.map(function (x) { return '<div><div class="n-im"><img src="' + A + x[0] + '" alt="' + x[1] + '" loading="lazy"></div><h3>' + x[1] + '</h3><p>' + esc(tr(x[2])) + '</p></div>'; }).join('') + '</div></section>';
-    if (b.k === 'nOne') return '<section class="bd n-one' + (b.r ? ' r' : '') + '">' + pic(b.img, b.t, 'n-p') + '<div class="n-tx"><div><h2>' + esc(b.t) + '</h2><p>' + esc(tr(b.p)) + '</p></div><div class="n-el">' + b.el.map(function (x) { return '<div>' + pic(x[0], tr(x[1])) + '<p>' + esc(tr(x[1])) + '</p></div>'; }).join('') + '</div></div></section>';
+    if (b.k === 'nOne') return '<section class="bd n-one' + (b.r ? ' r' : '') + (b.n ? ' s' + b.n : '') + '">' + pic(b.img, b.t, 'n-p') + '<div class="n-tx"><div><h2>' + (b.h ? tr(b.h) : esc(b.t)) + '</h2><p>' + esc(tr(b.p)) + '</p></div><div class="n-el">' + b.el.map(function (x) { return '<div>' + pic(x[0], tr(x[1])) + '<p>' + esc(tr(x[1])) + '</p></div>'; }).join('') + '</div></div></section>';
     if (b.k === 'nSteps') return '<section class="bd n-red n-steps">' + hd() + '<div class="n-pp">' + b.imgs.map(function (x) { return pic(x, tr(b.h).replace('<br>', ' ')); }).join('') + '</div></section>';
     if (b.k === 'nGrid') return '<section class="bd n-red n-grid ' + b.cls + '">' + hd() + '<div class="n-g">' + b.imgs.map(function (x) { return pic(x, tr(b.h).replace('<br>', ' ')); }).join('') + '</div></section>';
     if (b.k === 'nAll') return '<section class="bd n-all"><div class="n-a">' + b.imgs.map(function (x) { return pic(x, 'Poster'); }).join('') + '</div>' + cap(b.cap) + '</section>';
