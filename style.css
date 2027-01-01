@@ -836,3 +836,24 @@ h2{font:700 clamp(40px,6vw,72px)/1 var(--display);letter-spacing:-.04em;margin:0
   .aui .bd.n-end{aspect-ratio:4/3}.aui .n-end .n-ou{width:170px;top:27%}.aui .bd.n-end .c2{top:41%;padding:0 20px;font-size:13px}
   .aui .n-end::after{width:70%}
 }
+
+/* ---------- WASL: the yellow stroke of the word runs behind every poster ---------- */
+.bds.wasl{--stage:#F6EBDD;font-family:"Rubik",var(--body);color:#4A1D08}
+.wasl .bd p{color:#4A1D08}.wasl .bd.bd-full{aspect-ratio:16/9}
+.wasl .bd.s-cover{aspect-ratio:16/9;color:#fff;font-weight:500;font-size:max(12px,32*var(--u));line-height:1.3;background:#E5570C}
+.wasl .s-cover .s-ou,.wasl .s-c .c1{left:calc(100*var(--u))}.wasl .s-c .c0,.wasl .s-c .c2{right:calc(100*var(--u))}
+.wasl .bd.bd-idea{aspect-ratio:2400/1100;background:#E5570C;color:#fff;padding-bottom:calc(150*var(--u))}.wasl .bd-idea p{color:#fff}.wasl .bd-idea h2{font-size:calc(124*var(--u))}
+.wasl .bd-idea::before,.wasl .n-one::before{content:"";position:absolute;left:0;right:0;height:calc(84*var(--u));background:#FFC91F}
+.wasl .bd-idea::before{top:calc(520*var(--u))}.wasl .n-one::before{top:calc(700*var(--u))}
+.wasl .n-one .n-p,.wasl .n-one .n-tx{position:relative}.wasl .n-one .n-p{box-shadow:0 calc(26*var(--u)) calc(60*var(--u)) #7a2c0833}
+.wasl .bd.s1{background:#F9E4DF}.wasl .bd.s2{background:#FBE6D3}.wasl .bd.s3{background:#E4EDF6}.wasl .bd.s4{background:#F6EBDD}
+.wasl .bd.w-films{background:#3A1506;color:#fff}.wasl .w-films p{color:#FBE6D3}
+.w-v{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(36*var(--u));padding:0 calc(100*var(--u)) calc(110*var(--u))}
+.w-v .screen{aspect-ratio:4/5;border-radius:0}.wasl .w-v p{font-weight:500;font-size:max(13px,30*var(--u));margin-top:calc(20*var(--u));color:#FFC91F}
+.wasl .bd.n-end{background:#D94C06;color:#fff}.wasl .n-end .c3{max-width:52%;text-wrap:balance}
+@media (max-width:820px){
+  .wasl .bd.s-cover{aspect-ratio:auto}.wasl .bd.bd-idea{aspect-ratio:auto;padding-bottom:44px;gap:0}.wasl .bd-idea h2{font-size:clamp(30px,8.6cqw,56px)}
+  .wasl .bd-idea::before{position:static;display:block;order:1;height:22px;margin:30px -20px}.wasl .bd-idea h2{order:0}.wasl .bd-idea .bd-facts{order:2}
+  .wasl .n-one::before{top:calc(20px + 54cqw);height:26px}
+  .w-v{grid-template-columns:minmax(0,1fr);gap:28px;padding:0 20px 44px}.wasl .w-v p{font-size:16px;margin-top:12px}
+}
